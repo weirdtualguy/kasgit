@@ -4,7 +4,7 @@
     <title>Kaspa GitHub Ecosystem — Releases</title>
     <description>Recent releases across tracked Kaspa ecosystem repositories.</description>
     <link>https://github.com/kaspanet</link>
-    <lastBuildDate>Sat, 28 Nov 2026 11:43:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:54:33 +0000</lastBuildDate>
     <item>
       <title>doktor83/SRBMiner-Multi — SRBMiner-MULTI v3.9.1</title>
       <link>https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.1</link>
@@ -1040,13 +1040,6 @@
       <guid isPermaLink="true">https://github.com/kaspanet/rusty-kaspa/releases/tag/v1.3.0-toc.5</guid>
       <pubDate>Wed, 03 Jun 2026 13:34:34 +0000</pubDate>
       <description>v1.3.0-toc.5</description>
-    </item>
-    <item>
-      <title>doktor83/SRBMiner-Multi — SRBMiner-MULTI v3.3.3</title>
-      <link>https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.3</link>
-      <guid isPermaLink="true">https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.3</guid>
-      <pubDate>Mon, 01 Jun 2026 21:29:31 +0000</pubDate>
-      <description>3.3.3</description>
     </item>
   </channel>
 </rss>

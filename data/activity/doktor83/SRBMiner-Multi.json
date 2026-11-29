@@ -1,16 +1,8 @@
 {
   "repo": "doktor83/SRBMiner-Multi",
-  "generatedAt": "2026-11-28T11:43:31.012904+00:00",
+  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-24",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-10-25",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-11-29",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": null,
@@ -4002,6 +4002,13 @@
     {
       "date": "2026-11-28",
       "stars": 800,
+      "forks": 176,
+      "watchers": 87,
+      "openIssues": 32
+    },
+    {
+      "date": "2026-11-29",
+      "stars": 801,
       "forks": 176,
       "watchers": 87,
       "openIssues": 32

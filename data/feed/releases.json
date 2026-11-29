@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:43:31.012904+00:00",
+  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
   "lookbackDays": 180,
   "releases": [
     {
@@ -1185,14 +1185,6 @@
       "publishedAt": "2026-06-03T13:34:34Z",
       "url": "https://github.com/kaspanet/rusty-kaspa/releases/tag/v1.3.0-toc.5",
       "prerelease": true
-    },
-    {
-      "repo": "doktor83/SRBMiner-Multi",
-      "name": "SRBMiner-MULTI v3.3.3",
-      "tag": "3.3.3",
-      "publishedAt": "2026-06-01T21:29:31Z",
-      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.3",
-      "prerelease": false
     }
   ]
 }
