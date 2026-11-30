@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
+  "generatedAt": "2026-11-30T13:37:24.856553+00:00",
   "lookbackDays": 400,
   "orgs": [
     "kaspanet"
@@ -7,20 +7,12 @@
   "repoCount": 93,
   "series": [
     {
-      "date": "2025-10-25",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
       "date": "2025-10-26",
-      "commits": 17,
+      "commits": 3,
       "prs": 1,
       "issues": 0,
       "releases": 0,
-      "activeDevs": 4
+      "activeDevs": 3
     },
     {
       "date": "2025-10-27",
@@ -3208,11 +3200,19 @@
     },
     {
       "date": "2026-11-29",
-      "commits": 0,
-      "prs": 0,
+      "commits": 5,
+      "prs": 3,
       "issues": 2,
+      "releases": 1,
+      "activeDevs": 3
+    },
+    {
+      "date": "2026-11-30",
+      "commits": 4,
+      "prs": 4,
+      "issues": 0,
       "releases": 0,
-      "activeDevs": 0
+      "activeDevs": 2
     }
   ],
   "partialDataRepos": {
@@ -3222,16 +3222,16 @@
     "releases": []
   },
   "languages": {
-    "Rust": 24104857,
-    "TypeScript": 12950609,
+    "Rust": 24153611,
+    "TypeScript": 13062808,
     "Go": 7287198,
-    "JavaScript": 5443797,
+    "JavaScript": 5464716,
     "C": 2501435,
     "Python": 2393100,
     "Dart": 2152675,
     "Jupyter Notebook": 1767442,
     "C++": 961857,
-    "HTML": 723032,
+    "HTML": 723233,
     "SCSS": 392100,
     "MDX": 195292,
     "VHDL": 188774,

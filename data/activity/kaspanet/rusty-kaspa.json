@@ -1,16 +1,8 @@
 {
   "repo": "kaspanet/rusty-kaspa",
-  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
+  "generatedAt": "2026-11-30T13:37:24.856553+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-25",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-10-26",
       "commits": 0,
@@ -3205,6 +3197,14 @@
     },
     {
       "date": "2026-11-29",
+      "commits": 1,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 1
+    },
+    {
+      "date": "2026-11-30",
       "commits": 0,
       "prs": 0,
       "issues": 0,
@@ -3235,7 +3235,7 @@
   "defaultBranch": "master",
   "homepage": null,
   "createdAt": "2022-07-17T23:32:26Z",
-  "pushedAt": "2026-11-23T15:55:14Z",
+  "pushedAt": "2026-11-29T20:07:22Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4031,16 +4031,23 @@
       "forks": 313,
       "watchers": 74,
       "openIssues": 226
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 881,
+      "forks": 314,
+      "watchers": 74,
+      "openIssues": 224
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 245,
+  "identifiedCommits": 246,
   "busFactor": 3,
   "topContributors": [
     {
       "login": "someone235",
-      "commits": 63
+      "commits": 64
     },
     {
       "login": "michaelsutton",

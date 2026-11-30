@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
+  "generatedAt": "2026-11-30T13:37:24.856553+00:00",
   "orgs": [
     "kaspanet"
   ],
@@ -12,7 +12,7 @@
   "starsCaptured": 90,
   "starHistoryBackfills": 0,
   "releaseFeedItems": 148,
-  "contributorsCaptured": 69,
+  "contributorsCaptured": 68,
   "ideasCaptured": 0,
   "failed": [
     "kaspanet/big-test-data",

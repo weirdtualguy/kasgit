@@ -1,19 +1,11 @@
 {
   "repo": "kaspa-ng/kaspa-rest-server",
-  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
+  "generatedAt": "2026-11-30T13:37:24.856553+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-10-25",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
       "date": "2025-10-26",
-      "commits": 5,
+      "commits": 1,
       "prs": 0,
       "issues": 0,
       "releases": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-11-30",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Python",
@@ -4019,16 +4019,23 @@
       "forks": 24,
       "watchers": 1,
       "openIssues": 2
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 8,
+      "forks": 24,
+      "watchers": 1,
+      "openIssues": 2
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 90,
+  "identifiedCommits": 79,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "supertypo",
-      "commits": 90
+      "commits": 79
     }
   ]
 }

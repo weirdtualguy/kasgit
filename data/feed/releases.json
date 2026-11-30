@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
+  "generatedAt": "2026-11-30T13:37:24.856553+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "doktor83/SRBMiner-Multi",
+      "name": "SRBMiner-MULTI v3.9.2",
+      "tag": "3.9.2",
+      "publishedAt": "2026-11-29T14:12:46Z",
+      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.2",
+      "prerelease": false
+    },
     {
       "repo": "doktor83/SRBMiner-Multi",
       "name": "SRBMiner-MULTI v3.9.1",
@@ -1177,14 +1185,6 @@
       "publishedAt": "2026-06-03T18:36:04Z",
       "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.4",
       "prerelease": false
-    },
-    {
-      "repo": "kaspanet/rusty-kaspa",
-      "name": "v1.3.0-toc.5",
-      "tag": "v1.3.0-toc.5",
-      "publishedAt": "2026-06-03T13:34:34Z",
-      "url": "https://github.com/kaspanet/rusty-kaspa/releases/tag/v1.3.0-toc.5",
-      "prerelease": true
     }
   ]
 }

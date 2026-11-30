@@ -1,23 +1,15 @@
 {
   "repo": "0xhappyboy/kaspa-sdk",
-  "generatedAt": "2026-11-29T11:54:33.980110+00:00",
+  "generatedAt": "2026-11-30T13:37:24.856553+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-10-25",
+      "date": "2025-10-26",
       "commits": 0,
       "prs": 0,
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
-    },
-    {
-      "date": "2025-10-26",
-      "commits": 10,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 1
     },
     {
       "date": "2025-10-27",
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-11-30",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Rust",
@@ -4010,16 +4010,18 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 0
+    },
+    {
+      "date": "2026-11-30",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 0
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 10,
-  "busFactor": 1,
-  "topContributors": [
-    {
-      "login": "0xhappyboy",
-      "commits": 10
-    }
-  ]
+  "identifiedCommits": 0,
+  "busFactor": null,
+  "topContributors": []
 }
