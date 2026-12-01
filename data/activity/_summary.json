@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:37:24.856553+00:00",
+  "generatedAt": "2026-12-01T21:01:05.427361+00:00",
   "lookbackDays": 400,
   "orgs": [
     "kaspanet"
@@ -7,20 +7,12 @@
   "repoCount": 93,
   "series": [
     {
-      "date": "2025-10-26",
-      "commits": 3,
-      "prs": 1,
+      "date": "2025-10-27",
+      "commits": 5,
+      "prs": 0,
       "issues": 0,
       "releases": 0,
-      "activeDevs": 3
-    },
-    {
-      "date": "2025-10-27",
-      "commits": 19,
-      "prs": 3,
-      "issues": 0,
-      "releases": 1,
-      "activeDevs": 7
+      "activeDevs": 2
     },
     {
       "date": "2025-10-28",
@@ -3208,11 +3200,19 @@
     },
     {
       "date": "2026-11-30",
-      "commits": 4,
+      "commits": 5,
       "prs": 4,
       "issues": 0,
+      "releases": 1,
+      "activeDevs": 3
+    },
+    {
+      "date": "2026-12-01",
+      "commits": 3,
+      "prs": 3,
+      "issues": 2,
       "releases": 0,
-      "activeDevs": 2
+      "activeDevs": 1
     }
   ],
   "partialDataRepos": {
@@ -3223,7 +3223,7 @@
   },
   "languages": {
     "Rust": 24153611,
-    "TypeScript": 13062808,
+    "TypeScript": 13168415,
     "Go": 7287198,
     "JavaScript": 5464716,
     "C": 2501435,
