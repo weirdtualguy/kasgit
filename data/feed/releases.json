@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-01T21:01:05.427361+00:00",
+  "generatedAt": "2026-12-03T02:13:15.711597+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "forbole/kastle",
+      "name": "v2.64.0",
+      "tag": "v2.64.0",
+      "publishedAt": "2026-12-02T08:36:44Z",
+      "url": "https://github.com/forbole/kastle/releases/tag/v2.64.0",
+      "prerelease": false
+    },
     {
       "repo": "bzminer/bzminer",
       "name": "BzMiner v100.90",
@@ -1160,30 +1168,6 @@
       "tag": "3.3.5",
       "publishedAt": "2026-06-07T11:19:19Z",
       "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.5",
-      "prerelease": false
-    },
-    {
-      "repo": "kaspanet/rusty-kaspa",
-      "name": "Mainnet Toccata Release - v2.0.0",
-      "tag": "v2.0.0",
-      "publishedAt": "2026-06-05T12:09:13Z",
-      "url": "https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.0.0",
-      "prerelease": false
-    },
-    {
-      "repo": "forbole/kastle",
-      "name": "v2.55.0",
-      "tag": "v2.55.0",
-      "publishedAt": "2026-06-05T10:29:21Z",
-      "url": "https://github.com/forbole/kastle/releases/tag/v2.55.0",
-      "prerelease": false
-    },
-    {
-      "repo": "kaspanet/kaspad",
-      "name": "v0.12.23",
-      "tag": "v0.12.23",
-      "publishedAt": "2026-06-05T09:05:27Z",
-      "url": "https://github.com/kaspanet/kaspad/releases/tag/v0.12.23",
       "prerelease": false
     }
   ]

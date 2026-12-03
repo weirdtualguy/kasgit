@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:01:05.427361+00:00",
+  "generatedAt": "2026-12-03T02:13:15.711597+00:00",
   "lookbackDays": 400,
   "note": "Commit counts are cumulative over lookbackDays, not sliced by the dashboard's 7/30/90/365-day range selector. Only commits linked to a real GitHub account are included; commits from an email with no linked account are excluded, not attributed by guesswork. firstCommitAt is the earliest commit seen for that login within lookbackDays, used as a 'new contributor' signal on the front end \u2014 not a claim about their GitHub history before this window. activeDates is every distinct day (UTC) they committed to any tracked repo, used to compute real period-over-period distinct-contributor deltas.",
   "contributors": [
@@ -7,22 +7,21 @@
       "login": "giladm11",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13984392?v=4",
       "htmlUrl": "https://github.com/giladm11",
-      "commits": 313,
+      "commits": 304,
       "repos": [
         {
           "repo": "KASPACOM/kaspacom-web-wallet",
-          "commits": 290
+          "commits": 281
         },
         {
           "repo": "kaspacom/swap-widget",
           "commits": 23
         }
       ],
-      "firstCommitAt": "2025-10-28T15:05:30Z",
+      "firstCommitAt": "2025-10-29T10:29:57Z",
       "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
       "lastCommitAt": "2026-10-05T12:14:35Z",
       "activeDates": [
-        "2025-10-28",
         "2025-10-29",
         "2025-11-02",
         "2025-11-03",
@@ -555,16 +554,16 @@
       "login": "leobragaz",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26248202?v=4",
       "htmlUrl": "https://github.com/leobragaz",
-      "commits": 107,
+      "commits": 110,
       "repos": [
         {
           "repo": "forbole/kastle",
-          "commits": 107
+          "commits": 110
         }
       ],
       "firstCommitAt": "2026-07-29T10:05:17Z",
       "firstCommitRepo": "forbole/kastle",
-      "lastCommitAt": "2026-12-01T10:50:13Z",
+      "lastCommitAt": "2026-12-02T07:43:03Z",
       "activeDates": [
         "2026-07-29",
         "2026-08-13",
@@ -602,7 +601,8 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
       "repoCount": 1
     },
@@ -671,101 +671,6 @@
         "2026-07-06"
       ],
       "repoCount": 1
-    },
-    {
-      "login": "IzioDev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9900846?v=4",
-      "htmlUrl": "https://github.com/IzioDev",
-      "commits": 78,
-      "repos": [
-        {
-          "repo": "kaspanet/rusty-kaspa",
-          "commits": 31
-        },
-        {
-          "repo": "K-Kluster/kaspa-js",
-          "commits": 16
-        },
-        {
-          "repo": "kaspanet/silverscript",
-          "commits": 10
-        },
-        {
-          "repo": "kaspanet/kccs",
-          "commits": 9
-        },
-        {
-          "repo": "michaelsutton/argent",
-          "commits": 4
-        },
-        {
-          "repo": "kaspa-live/kaspa-graph-inspector",
-          "commits": 3
-        },
-        {
-          "repo": "kaspanet/docs",
-          "commits": 2
-        },
-        {
-          "repo": "aspectron/kaspa-resolver",
-          "commits": 2
-        },
-        {
-          "repo": "aspectron/kaspa-ng",
-          "commits": 1
-        }
-      ],
-      "firstCommitAt": "2025-10-27T23:10:58Z",
-      "firstCommitRepo": "K-Kluster/kaspa-js",
-      "lastCommitAt": "2026-11-12T19:10:22Z",
-      "activeDates": [
-        "2025-10-27",
-        "2025-10-28",
-        "2025-12-11",
-        "2025-12-13",
-        "2025-12-22",
-        "2026-01-04",
-        "2026-01-05",
-        "2026-01-08",
-        "2026-01-09",
-        "2026-01-19",
-        "2026-01-30",
-        "2026-02-09",
-        "2026-02-26",
-        "2026-03-14",
-        "2026-03-17",
-        "2026-04-07",
-        "2026-04-23",
-        "2026-05-05",
-        "2026-05-15",
-        "2026-05-16",
-        "2026-06-01",
-        "2026-06-03",
-        "2026-06-04",
-        "2026-06-08",
-        "2026-06-15",
-        "2026-06-21",
-        "2026-06-24",
-        "2026-06-26",
-        "2026-06-30",
-        "2026-07-07",
-        "2026-07-09",
-        "2026-07-15",
-        "2026-08-20",
-        "2026-08-23",
-        "2026-08-24",
-        "2026-08-27",
-        "2026-09-14",
-        "2026-09-27",
-        "2026-09-28",
-        "2026-09-29",
-        "2026-10-01",
-        "2026-10-14",
-        "2026-10-23",
-        "2026-11-02",
-        "2026-11-12"
-      ],
-      "repoCount": 9
     },
     {
       "login": "doktor83",
@@ -884,6 +789,99 @@
         "2026-06-24"
       ],
       "repoCount": 1
+    },
+    {
+      "login": "IzioDev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9900846?v=4",
+      "htmlUrl": "https://github.com/IzioDev",
+      "commits": 71,
+      "repos": [
+        {
+          "repo": "kaspanet/rusty-kaspa",
+          "commits": 31
+        },
+        {
+          "repo": "kaspanet/silverscript",
+          "commits": 10
+        },
+        {
+          "repo": "kaspanet/kccs",
+          "commits": 9
+        },
+        {
+          "repo": "K-Kluster/kaspa-js",
+          "commits": 9
+        },
+        {
+          "repo": "michaelsutton/argent",
+          "commits": 4
+        },
+        {
+          "repo": "kaspa-live/kaspa-graph-inspector",
+          "commits": 3
+        },
+        {
+          "repo": "kaspanet/docs",
+          "commits": 2
+        },
+        {
+          "repo": "aspectron/kaspa-resolver",
+          "commits": 2
+        },
+        {
+          "repo": "aspectron/kaspa-ng",
+          "commits": 1
+        }
+      ],
+      "firstCommitAt": "2025-12-11T01:06:15Z",
+      "firstCommitRepo": "kaspanet/rusty-kaspa",
+      "lastCommitAt": "2026-11-12T19:10:22Z",
+      "activeDates": [
+        "2025-12-11",
+        "2025-12-13",
+        "2025-12-22",
+        "2026-01-04",
+        "2026-01-05",
+        "2026-01-08",
+        "2026-01-09",
+        "2026-01-19",
+        "2026-01-30",
+        "2026-02-09",
+        "2026-02-26",
+        "2026-03-14",
+        "2026-03-17",
+        "2026-04-07",
+        "2026-04-23",
+        "2026-05-05",
+        "2026-05-15",
+        "2026-05-16",
+        "2026-06-01",
+        "2026-06-03",
+        "2026-06-04",
+        "2026-06-08",
+        "2026-06-15",
+        "2026-06-21",
+        "2026-06-24",
+        "2026-06-26",
+        "2026-06-30",
+        "2026-07-07",
+        "2026-07-09",
+        "2026-07-15",
+        "2026-08-20",
+        "2026-08-23",
+        "2026-08-24",
+        "2026-08-27",
+        "2026-09-14",
+        "2026-09-27",
+        "2026-09-28",
+        "2026-09-29",
+        "2026-10-01",
+        "2026-10-14",
+        "2026-10-23",
+        "2026-11-02",
+        "2026-11-12"
+      ],
+      "repoCount": 9
     },
     {
       "login": "azbuky",
@@ -1105,16 +1103,16 @@
       "login": "forbole-release-please-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32561566?v=4",
       "htmlUrl": "https://github.com/apps/forbole-release-please-bot",
-      "commits": 52,
+      "commits": 53,
       "repos": [
         {
           "repo": "forbole/kastle",
-          "commits": 52
+          "commits": 53
         }
       ],
       "firstCommitAt": "2025-11-06T06:22:56Z",
       "firstCommitRepo": "forbole/kastle",
-      "lastCommitAt": "2026-11-19T09:50:51Z",
+      "lastCommitAt": "2026-12-02T08:36:21Z",
       "activeDates": [
         "2025-11-06",
         "2025-11-10",
@@ -1160,7 +1158,8 @@
         "2026-11-11",
         "2026-11-16",
         "2026-11-17",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-02"
       ],
       "repoCount": 1
     },

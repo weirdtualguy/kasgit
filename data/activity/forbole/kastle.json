@@ -1,24 +1,8 @@
 {
   "repo": "forbole/kastle",
-  "generatedAt": "2026-12-01T21:01:05.427361+00:00",
+  "generatedAt": "2026-12-03T02:13:15.711597+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-27",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
-      "date": "2025-10-28",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-10-29",
       "commits": 0,
@@ -3210,12 +3194,28 @@
       "issues": 1,
       "releases": 0,
       "activeDevs": 1
+    },
+    {
+      "date": "2026-12-02",
+      "commits": 4,
+      "prs": 4,
+      "issues": 0,
+      "releases": 1,
+      "activeDevs": 2
+    },
+    {
+      "date": "2026-12-03",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "TypeScript",
   "languages": {
-    "TypeScript": 4246710,
-    "JavaScript": 601696,
+    "TypeScript": 4321440,
+    "JavaScript": 601893,
     "Python": 38915,
     "HTML": 3839,
     "CSS": 1069
@@ -3231,7 +3231,7 @@
   "defaultBranch": "main",
   "homepage": "https://kastle.cc",
   "createdAt": "2025-02-03T08:20:39Z",
-  "pushedAt": "2026-12-01T10:50:54Z",
+  "pushedAt": "2026-12-02T09:07:44Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4041,16 +4041,23 @@
       "forks": 3,
       "watchers": 2,
       "openIssues": 40
+    },
+    {
+      "date": "2026-12-03",
+      "stars": 15,
+      "forks": 3,
+      "watchers": 2,
+      "openIssues": 39
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 242,
+  "identifiedCommits": 246,
   "busFactor": 2,
   "topContributors": [
     {
       "login": "leobragaz",
-      "commits": 107
+      "commits": 110
     },
     {
       "login": "dadamu",
@@ -4058,7 +4065,7 @@
     },
     {
       "login": "forbole-release-please-bot[bot]",
-      "commits": 52
+      "commits": 53
     },
     {
       "login": "nicoletting",

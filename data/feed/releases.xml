@@ -4,7 +4,14 @@
     <title>Kaspa GitHub Ecosystem — Releases</title>
     <description>Recent releases across tracked Kaspa ecosystem repositories.</description>
     <link>https://github.com/kaspanet</link>
-    <lastBuildDate>Tue, 01 Dec 2026 21:01:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:13:15 +0000</lastBuildDate>
+    <item>
+      <title>forbole/kastle — v2.64.0</title>
+      <link>https://github.com/forbole/kastle/releases/tag/v2.64.0</link>
+      <guid isPermaLink="true">https://github.com/forbole/kastle/releases/tag/v2.64.0</guid>
+      <pubDate>Wed, 02 Dec 2026 08:36:44 +0000</pubDate>
+      <description>v2.64.0</description>
+    </item>
     <item>
       <title>bzminer/bzminer — BzMiner v100.90</title>
       <link>https://github.com/bzminer/bzminer/releases/tag/v100.90</link>
@@ -1019,27 +1026,6 @@
       <guid isPermaLink="true">https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.5</guid>
       <pubDate>Sun, 07 Jun 2026 11:19:19 +0000</pubDate>
       <description>3.3.5</description>
-    </item>
-    <item>
-      <title>kaspanet/rusty-kaspa — Mainnet Toccata Release - v2.0.0</title>
-      <link>https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.0.0</link>
-      <guid isPermaLink="true">https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.0.0</guid>
-      <pubDate>Fri, 05 Jun 2026 12:09:13 +0000</pubDate>
-      <description>v2.0.0</description>
-    </item>
-    <item>
-      <title>forbole/kastle — v2.55.0</title>
-      <link>https://github.com/forbole/kastle/releases/tag/v2.55.0</link>
-      <guid isPermaLink="true">https://github.com/forbole/kastle/releases/tag/v2.55.0</guid>
-      <pubDate>Fri, 05 Jun 2026 10:29:21 +0000</pubDate>
-      <description>v2.55.0</description>
-    </item>
-    <item>
-      <title>kaspanet/kaspad — v0.12.23</title>
-      <link>https://github.com/kaspanet/kaspad/releases/tag/v0.12.23</link>
-      <guid isPermaLink="true">https://github.com/kaspanet/kaspad/releases/tag/v0.12.23</guid>
-      <pubDate>Fri, 05 Jun 2026 09:05:27 +0000</pubDate>
-      <description>v0.12.23</description>
     </item>
   </channel>
 </rss>

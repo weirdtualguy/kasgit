@@ -1,28 +1,12 @@
 {
   "repo": "KASPACOM/kaspacom-web-wallet",
-  "generatedAt": "2026-12-01T21:01:05.427361+00:00",
+  "generatedAt": "2026-12-03T02:13:15.711597+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-10-27",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
-      "date": "2025-10-28",
-      "commits": 10,
-      "prs": 2,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 2
-    },
-    {
       "date": "2025-10-29",
-      "commits": 5,
-      "prs": 2,
+      "commits": 3,
+      "prs": 1,
       "issues": 0,
       "releases": 0,
       "activeDevs": 1
@@ -3210,6 +3194,22 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-02",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
+    },
+    {
+      "date": "2026-12-03",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "TypeScript",
@@ -4027,16 +4027,23 @@
       "forks": 1,
       "watchers": 2,
       "openIssues": 4
+    },
+    {
+      "date": "2026-12-03",
+      "stars": 10,
+      "forks": 1,
+      "watchers": 2,
+      "openIssues": 4
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 544,
+  "identifiedCommits": 535,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "giladm11",
-      "commits": 290
+      "commits": 281
     },
     {
       "login": "ems-aleksandar",
