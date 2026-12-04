@@ -1,16 +1,8 @@
 {
   "repo": "trillskillz/OpenSilver",
-  "generatedAt": "2026-12-03T02:13:15.711597+00:00",
+  "generatedAt": "2026-12-04T04:14:38.663213+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-29",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-10-30",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-04",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Rust",
@@ -4044,6 +4044,13 @@
     },
     {
       "date": "2026-12-03",
+      "stars": 8,
+      "forks": 0,
+      "watchers": 1,
+      "openIssues": 2
+    },
+    {
+      "date": "2026-12-04",
       "stars": 8,
       "forks": 0,
       "watchers": 1,

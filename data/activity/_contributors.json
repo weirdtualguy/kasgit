@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:13:15.711597+00:00",
+  "generatedAt": "2026-12-04T04:14:38.663213+00:00",
   "lookbackDays": 400,
   "note": "Commit counts are cumulative over lookbackDays, not sliced by the dashboard's 7/30/90/365-day range selector. Only commits linked to a real GitHub account are included; commits from an email with no linked account are excluded, not attributed by guesswork. firstCommitAt is the earliest commit seen for that login within lookbackDays, used as a 'new contributor' signal on the front end \u2014 not a claim about their GitHub history before this window. activeDates is every distinct day (UTC) they committed to any tracked repo, used to compute real period-over-period distinct-contributor deltas.",
   "contributors": [
@@ -7,22 +7,21 @@
       "login": "giladm11",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13984392?v=4",
       "htmlUrl": "https://github.com/giladm11",
-      "commits": 304,
+      "commits": 301,
       "repos": [
         {
           "repo": "KASPACOM/kaspacom-web-wallet",
-          "commits": 281
+          "commits": 278
         },
         {
           "repo": "kaspacom/swap-widget",
           "commits": 23
         }
       ],
-      "firstCommitAt": "2025-10-29T10:29:57Z",
+      "firstCommitAt": "2025-11-02T23:54:36Z",
       "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
       "lastCommitAt": "2026-10-05T12:14:35Z",
       "activeDates": [
-        "2025-10-29",
         "2025-11-02",
         "2025-11-03",
         "2025-11-04",
@@ -105,6 +104,155 @@
         "2026-10-05"
       ],
       "repoCount": 2
+    },
+    {
+      "login": "michaelsutton",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6299204?v=4",
+      "htmlUrl": "https://github.com/michaelsutton",
+      "commits": 212,
+      "repos": [
+        {
+          "repo": "michaelsutton/argent",
+          "commits": 101
+        },
+        {
+          "repo": "kaspanet/rusty-kaspa",
+          "commits": 52
+        },
+        {
+          "repo": "kaspanet/silverscript",
+          "commits": 20
+        },
+        {
+          "repo": "kaspanet/docs",
+          "commits": 19
+        },
+        {
+          "repo": "kaspanet/cpuminer",
+          "commits": 9
+        },
+        {
+          "repo": "kaspanet/kips",
+          "commits": 5
+        },
+        {
+          "repo": "kaspanet/kccs",
+          "commits": 3
+        },
+        {
+          "repo": "kaspanet/kaspa-r0-recursion-legacy",
+          "commits": 2
+        },
+        {
+          "repo": "kaspanet/workflow-perf-monitor-rs",
+          "commits": 1
+        }
+      ],
+      "firstCommitAt": "2025-11-11T13:56:59Z",
+      "firstCommitRepo": "kaspanet/rusty-kaspa",
+      "lastCommitAt": "2026-12-03T11:43:38Z",
+      "activeDates": [
+        "2025-11-11",
+        "2025-12-02",
+        "2025-12-23",
+        "2025-12-25",
+        "2025-12-29",
+        "2026-01-02",
+        "2026-01-14",
+        "2026-01-19",
+        "2026-01-20",
+        "2026-01-22",
+        "2026-01-23",
+        "2026-01-27",
+        "2026-01-29",
+        "2026-02-06",
+        "2026-02-07",
+        "2026-02-08",
+        "2026-02-09",
+        "2026-02-10",
+        "2026-03-04",
+        "2026-03-06",
+        "2026-03-09",
+        "2026-03-10",
+        "2026-03-11",
+        "2026-03-13",
+        "2026-03-26",
+        "2026-04-07",
+        "2026-04-12",
+        "2026-04-27",
+        "2026-04-30",
+        "2026-05-01",
+        "2026-05-02",
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-14",
+        "2026-05-15",
+        "2026-05-19",
+        "2026-05-21",
+        "2026-05-28",
+        "2026-06-01",
+        "2026-06-02",
+        "2026-06-04",
+        "2026-06-15",
+        "2026-06-16",
+        "2026-06-17",
+        "2026-06-23",
+        "2026-06-24",
+        "2026-06-26",
+        "2026-06-30",
+        "2026-07-02",
+        "2026-07-07",
+        "2026-07-08",
+        "2026-07-09",
+        "2026-07-12",
+        "2026-07-15",
+        "2026-07-16",
+        "2026-07-19",
+        "2026-07-20",
+        "2026-07-21",
+        "2026-07-22",
+        "2026-07-23",
+        "2026-07-24",
+        "2026-07-25",
+        "2026-07-26",
+        "2026-07-27",
+        "2026-07-28",
+        "2026-07-29",
+        "2026-07-30",
+        "2026-07-31",
+        "2026-08-02",
+        "2026-08-17",
+        "2026-08-20",
+        "2026-08-23",
+        "2026-08-24",
+        "2026-08-25",
+        "2026-08-26",
+        "2026-08-29",
+        "2026-08-30",
+        "2026-08-31",
+        "2026-09-02",
+        "2026-09-10",
+        "2026-09-29",
+        "2026-09-30",
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-07",
+        "2026-10-19",
+        "2026-11-01",
+        "2026-11-04",
+        "2026-11-06",
+        "2026-11-12",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-03"
+      ],
+      "repoCount": 9
     },
     {
       "login": "someone235",
@@ -227,155 +375,6 @@
         "2026-11-29"
       ],
       "repoCount": 5
-    },
-    {
-      "login": "michaelsutton",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6299204?v=4",
-      "htmlUrl": "https://github.com/michaelsutton",
-      "commits": 206,
-      "repos": [
-        {
-          "repo": "michaelsutton/argent",
-          "commits": 94
-        },
-        {
-          "repo": "kaspanet/rusty-kaspa",
-          "commits": 53
-        },
-        {
-          "repo": "kaspanet/silverscript",
-          "commits": 20
-        },
-        {
-          "repo": "kaspanet/docs",
-          "commits": 19
-        },
-        {
-          "repo": "kaspanet/cpuminer",
-          "commits": 9
-        },
-        {
-          "repo": "kaspanet/kips",
-          "commits": 5
-        },
-        {
-          "repo": "kaspanet/kccs",
-          "commits": 3
-        },
-        {
-          "repo": "kaspanet/kaspa-r0-recursion-legacy",
-          "commits": 2
-        },
-        {
-          "repo": "kaspanet/workflow-perf-monitor-rs",
-          "commits": 1
-        }
-      ],
-      "firstCommitAt": "2025-10-29T19:10:20Z",
-      "firstCommitRepo": "kaspanet/rusty-kaspa",
-      "lastCommitAt": "2026-11-30T11:31:04Z",
-      "activeDates": [
-        "2025-10-29",
-        "2025-11-11",
-        "2025-12-02",
-        "2025-12-23",
-        "2025-12-25",
-        "2025-12-29",
-        "2026-01-02",
-        "2026-01-14",
-        "2026-01-19",
-        "2026-01-20",
-        "2026-01-22",
-        "2026-01-23",
-        "2026-01-27",
-        "2026-01-29",
-        "2026-02-06",
-        "2026-02-07",
-        "2026-02-08",
-        "2026-02-09",
-        "2026-02-10",
-        "2026-03-04",
-        "2026-03-06",
-        "2026-03-09",
-        "2026-03-10",
-        "2026-03-11",
-        "2026-03-13",
-        "2026-03-26",
-        "2026-04-07",
-        "2026-04-12",
-        "2026-04-27",
-        "2026-04-30",
-        "2026-05-01",
-        "2026-05-02",
-        "2026-05-04",
-        "2026-05-05",
-        "2026-05-14",
-        "2026-05-15",
-        "2026-05-19",
-        "2026-05-21",
-        "2026-05-28",
-        "2026-06-01",
-        "2026-06-02",
-        "2026-06-04",
-        "2026-06-15",
-        "2026-06-16",
-        "2026-06-17",
-        "2026-06-23",
-        "2026-06-24",
-        "2026-06-26",
-        "2026-06-30",
-        "2026-07-02",
-        "2026-07-07",
-        "2026-07-08",
-        "2026-07-09",
-        "2026-07-12",
-        "2026-07-15",
-        "2026-07-16",
-        "2026-07-19",
-        "2026-07-20",
-        "2026-07-21",
-        "2026-07-22",
-        "2026-07-23",
-        "2026-07-24",
-        "2026-07-25",
-        "2026-07-26",
-        "2026-07-27",
-        "2026-07-28",
-        "2026-07-29",
-        "2026-07-30",
-        "2026-07-31",
-        "2026-08-02",
-        "2026-08-17",
-        "2026-08-20",
-        "2026-08-23",
-        "2026-08-24",
-        "2026-08-25",
-        "2026-08-26",
-        "2026-08-29",
-        "2026-08-30",
-        "2026-08-31",
-        "2026-09-02",
-        "2026-09-10",
-        "2026-09-29",
-        "2026-09-30",
-        "2026-10-04",
-        "2026-10-05",
-        "2026-10-07",
-        "2026-10-19",
-        "2026-11-01",
-        "2026-11-04",
-        "2026-11-06",
-        "2026-11-12",
-        "2026-11-22",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-29",
-        "2026-11-30"
-      ],
-      "repoCount": 9
     },
     {
       "login": "biryukovmaxim",
@@ -683,11 +682,10 @@
           "commits": 74
         }
       ],
-      "firstCommitAt": "2025-10-29T16:15:04Z",
+      "firstCommitAt": "2025-11-03T13:18:40Z",
       "firstCommitRepo": "doktor83/SRBMiner-Multi",
-      "lastCommitAt": "2026-11-29T13:57:23Z",
+      "lastCommitAt": "2026-12-03T18:12:21Z",
       "activeDates": [
-        "2025-10-29",
         "2025-11-03",
         "2025-11-06",
         "2025-12-05",
@@ -741,7 +739,8 @@
         "2026-11-17",
         "2026-11-22",
         "2026-11-26",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-03"
       ],
       "repoCount": 1
     },
@@ -1289,43 +1288,19 @@
       "repoCount": 2
     },
     {
-      "login": "Aaditya1273",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/189955193?v=4",
-      "htmlUrl": "https://github.com/Aaditya1273",
-      "commits": 40,
-      "repos": [
-        {
-          "repo": "Aaditya1273/K-SYNCHRONY",
-          "commits": 40
-        }
-      ],
-      "firstCommitAt": "2025-11-04T14:11:18Z",
-      "firstCommitRepo": "Aaditya1273/K-SYNCHRONY",
-      "lastCommitAt": "2026-02-15T08:39:23Z",
-      "activeDates": [
-        "2025-11-04",
-        "2026-02-10",
-        "2026-02-11",
-        "2026-02-13",
-        "2026-02-14",
-        "2026-02-15"
-      ],
-      "repoCount": 1
-    },
-    {
       "login": "bzminer",
       "avatarUrl": "https://avatars.githubusercontent.com/u/83083846?v=4",
       "htmlUrl": "https://github.com/bzminer",
-      "commits": 38,
+      "commits": 40,
       "repos": [
         {
           "repo": "bzminer/bzminer",
-          "commits": 38
+          "commits": 40
         }
       ],
       "firstCommitAt": "2025-12-18T15:12:18Z",
       "firstCommitRepo": "bzminer/bzminer",
-      "lastCommitAt": "2026-11-30T21:47:38Z",
+      "lastCommitAt": "2026-12-03T16:19:27Z",
       "activeDates": [
         "2025-12-18",
         "2026-02-16",
@@ -1354,7 +1329,32 @@
         "2026-11-13",
         "2026-11-24",
         "2026-11-26",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-03"
+      ],
+      "repoCount": 1
+    },
+    {
+      "login": "Aaditya1273",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/189955193?v=4",
+      "htmlUrl": "https://github.com/Aaditya1273",
+      "commits": 40,
+      "repos": [
+        {
+          "repo": "Aaditya1273/K-SYNCHRONY",
+          "commits": 40
+        }
+      ],
+      "firstCommitAt": "2025-11-04T14:11:18Z",
+      "firstCommitRepo": "Aaditya1273/K-SYNCHRONY",
+      "lastCommitAt": "2026-02-15T08:39:23Z",
+      "activeDates": [
+        "2025-11-04",
+        "2026-02-10",
+        "2026-02-11",
+        "2026-02-13",
+        "2026-02-14",
+        "2026-02-15"
       ],
       "repoCount": 1
     },
@@ -1817,30 +1817,6 @@
       "repoCount": 2
     },
     {
-      "login": "yeren0914",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8509626?v=4",
-      "htmlUrl": "https://github.com/yeren0914",
-      "commits": 8,
-      "repos": [
-        {
-          "repo": "kasplex/sdk-kiwi",
-          "commits": 8
-        }
-      ],
-      "firstCommitAt": "2025-10-29T07:37:52Z",
-      "firstCommitRepo": "kasplex/sdk-kiwi",
-      "lastCommitAt": "2026-04-27T08:00:35Z",
-      "activeDates": [
-        "2025-10-29",
-        "2025-11-04",
-        "2026-01-21",
-        "2026-01-28",
-        "2026-03-02",
-        "2026-04-27"
-      ],
-      "repoCount": 1
-    },
-    {
       "login": "atharaldsen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17765161?v=4",
       "htmlUrl": "https://github.com/atharaldsen",
@@ -1864,35 +1840,6 @@
         "2026-10-13"
       ],
       "repoCount": 1
-    },
-    {
-      "login": "freshair18",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/139654058?v=4",
-      "htmlUrl": "https://github.com/freshair18",
-      "commits": 7,
-      "repos": [
-        {
-          "repo": "kaspanet/rusty-kaspa",
-          "commits": 6
-        },
-        {
-          "repo": "michaelsutton/argent",
-          "commits": 1
-        }
-      ],
-      "firstCommitAt": "2025-10-29T12:57:29Z",
-      "firstCommitRepo": "kaspanet/rusty-kaspa",
-      "lastCommitAt": "2026-11-19T14:55:33Z",
-      "activeDates": [
-        "2025-10-29",
-        "2025-11-02",
-        "2025-11-13",
-        "2025-12-31",
-        "2026-01-01",
-        "2026-01-17",
-        "2026-11-19"
-      ],
-      "repoCount": 2
     },
     {
       "login": "w00c00",
@@ -1933,6 +1880,34 @@
       "repoCount": 1
     },
     {
+      "login": "freshair18",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/139654058?v=4",
+      "htmlUrl": "https://github.com/freshair18",
+      "commits": 6,
+      "repos": [
+        {
+          "repo": "kaspanet/rusty-kaspa",
+          "commits": 5
+        },
+        {
+          "repo": "michaelsutton/argent",
+          "commits": 1
+        }
+      ],
+      "firstCommitAt": "2025-11-02T06:39:47Z",
+      "firstCommitRepo": "kaspanet/rusty-kaspa",
+      "lastCommitAt": "2026-11-19T14:55:33Z",
+      "activeDates": [
+        "2025-11-02",
+        "2025-11-13",
+        "2025-12-31",
+        "2026-01-01",
+        "2026-01-17",
+        "2026-11-19"
+      ],
+      "repoCount": 2
+    },
+    {
       "login": "scojen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/186877745?v=4",
       "htmlUrl": "https://github.com/scojen",
@@ -1950,6 +1925,29 @@
         "2025-11-01",
         "2025-11-05",
         "2025-11-11"
+      ],
+      "repoCount": 1
+    },
+    {
+      "login": "yeren0914",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8509626?v=4",
+      "htmlUrl": "https://github.com/yeren0914",
+      "commits": 6,
+      "repos": [
+        {
+          "repo": "kasplex/sdk-kiwi",
+          "commits": 6
+        }
+      ],
+      "firstCommitAt": "2025-11-04T07:55:24Z",
+      "firstCommitRepo": "kasplex/sdk-kiwi",
+      "lastCommitAt": "2026-04-27T08:00:35Z",
+      "activeDates": [
+        "2025-11-04",
+        "2026-01-21",
+        "2026-01-28",
+        "2026-03-02",
+        "2026-04-27"
       ],
       "repoCount": 1
     },
@@ -2011,27 +2009,6 @@
         "2026-01-08",
         "2026-01-14",
         "2026-10-15"
-      ],
-      "repoCount": 1
-    },
-    {
-      "login": "Leon1777",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/168653957?v=4",
-      "htmlUrl": "https://github.com/Leon1777",
-      "commits": 3,
-      "repos": [
-        {
-          "repo": "kaspanet/rusty-kaspa",
-          "commits": 3
-        }
-      ],
-      "firstCommitAt": "2025-10-29T15:06:01Z",
-      "firstCommitRepo": "kaspanet/rusty-kaspa",
-      "lastCommitAt": "2026-03-03T20:29:54Z",
-      "activeDates": [
-        "2025-10-29",
-        "2026-02-08",
-        "2026-03-03"
       ],
       "repoCount": 1
     },
@@ -2154,6 +2131,26 @@
       "lastCommitAt": "2026-04-01T13:23:07Z",
       "activeDates": [
         "2026-04-01"
+      ],
+      "repoCount": 1
+    },
+    {
+      "login": "Leon1777",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/168653957?v=4",
+      "htmlUrl": "https://github.com/Leon1777",
+      "commits": 2,
+      "repos": [
+        {
+          "repo": "kaspanet/rusty-kaspa",
+          "commits": 2
+        }
+      ],
+      "firstCommitAt": "2026-02-08T02:15:38Z",
+      "firstCommitRepo": "kaspanet/rusty-kaspa",
+      "lastCommitAt": "2026-03-03T20:29:54Z",
+      "activeDates": [
+        "2026-02-08",
+        "2026-03-03"
       ],
       "repoCount": 1
     },
