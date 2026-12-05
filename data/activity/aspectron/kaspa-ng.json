@@ -1,16 +1,8 @@
 {
   "repo": "aspectron/kaspa-ng",
-  "generatedAt": "2026-12-04T04:14:38.663213+00:00",
+  "generatedAt": "2026-12-05T11:55:33.998789+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-30",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-10-31",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-05",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Rust",
@@ -4052,6 +4052,13 @@
     },
     {
       "date": "2026-12-04",
+      "stars": 104,
+      "forks": 33,
+      "watchers": 9,
+      "openIssues": 13
+    },
+    {
+      "date": "2026-12-05",
       "stars": 104,
       "forks": 33,
       "watchers": 9,

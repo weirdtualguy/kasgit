@@ -1,16 +1,8 @@
 {
   "repo": "develsoftware/GMinerRelease",
-  "generatedAt": "2026-12-04T04:14:38.663213+00:00",
+  "generatedAt": "2026-12-05T11:55:33.998789+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-30",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-10-31",
       "commits": 0,
@@ -3205,6 +3197,14 @@
     },
     {
       "date": "2026-12-04",
+      "commits": 2,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 1
+    },
+    {
+      "date": "2026-12-05",
       "commits": 0,
       "prs": 0,
       "issues": 0,
@@ -3224,9 +3224,9 @@
   ],
   "license": null,
   "defaultBranch": "master",
-  "homepage": "https://bitcointalk.org/index.php?topic=5034735.0",
+  "homepage": "https://gminer.pro",
   "createdAt": "2019-02-14T19:44:54Z",
-  "pushedAt": "2026-08-31T14:22:38Z",
+  "pushedAt": "2026-12-04T12:59:45Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4043,16 +4043,23 @@
       "forks": 322,
       "watchers": 121,
       "openIssues": 744
+    },
+    {
+      "date": "2026-12-05",
+      "stars": 1970,
+      "forks": 322,
+      "watchers": 121,
+      "openIssues": 744
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 4,
+  "identifiedCommits": 6,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "develsoftware",
-      "commits": 4
+      "commits": 6
     }
   ]
 }

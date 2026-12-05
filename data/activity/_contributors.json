@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:14:38.663213+00:00",
+  "generatedAt": "2026-12-05T11:55:33.998789+00:00",
   "lookbackDays": 400,
   "note": "Commit counts are cumulative over lookbackDays, not sliced by the dashboard's 7/30/90/365-day range selector. Only commits linked to a real GitHub account are included; commits from an email with no linked account are excluded, not attributed by guesswork. firstCommitAt is the earliest commit seen for that login within lookbackDays, used as a 'new contributor' signal on the front end \u2014 not a claim about their GitHub history before this window. activeDates is every distinct day (UTC) they committed to any tracked repo, used to compute real period-over-period distinct-contributor deltas.",
   "contributors": [
@@ -109,11 +109,11 @@
       "login": "michaelsutton",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6299204?v=4",
       "htmlUrl": "https://github.com/michaelsutton",
-      "commits": 212,
+      "commits": 213,
       "repos": [
         {
           "repo": "michaelsutton/argent",
-          "commits": 101
+          "commits": 102
         },
         {
           "repo": "kaspanet/rusty-kaspa",
@@ -150,7 +150,7 @@
       ],
       "firstCommitAt": "2025-11-11T13:56:59Z",
       "firstCommitRepo": "kaspanet/rusty-kaspa",
-      "lastCommitAt": "2026-12-03T11:43:38Z",
+      "lastCommitAt": "2026-12-04T13:02:29Z",
       "activeDates": [
         "2025-11-11",
         "2025-12-02",
@@ -250,7 +250,8 @@
         "2026-11-27",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "repoCount": 9
     },
@@ -1240,54 +1241,6 @@
       "repoCount": 1
     },
     {
-      "login": "5bb55b",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/179454876?v=4",
-      "htmlUrl": "https://github.com/5bb55b",
-      "commits": 41,
-      "repos": [
-        {
-          "repo": "kasplex/go-krc20d",
-          "commits": 40
-        },
-        {
-          "repo": "kasplex/indexer-executor",
-          "commits": 1
-        }
-      ],
-      "firstCommitAt": "2025-10-30T09:45:24Z",
-      "firstCommitRepo": "kasplex/indexer-executor",
-      "lastCommitAt": "2026-10-29T02:25:36Z",
-      "activeDates": [
-        "2025-10-30",
-        "2025-11-10",
-        "2025-12-12",
-        "2025-12-15",
-        "2025-12-16",
-        "2025-12-28",
-        "2026-01-13",
-        "2026-01-28",
-        "2026-01-30",
-        "2026-02-06",
-        "2026-02-09",
-        "2026-02-10",
-        "2026-03-02",
-        "2026-03-04",
-        "2026-03-31",
-        "2026-04-02",
-        "2026-04-03",
-        "2026-04-07",
-        "2026-04-09",
-        "2026-04-12",
-        "2026-04-13",
-        "2026-06-08",
-        "2026-06-16",
-        "2026-10-03",
-        "2026-10-12",
-        "2026-10-29"
-      ],
-      "repoCount": 2
-    },
-    {
       "login": "bzminer",
       "avatarUrl": "https://avatars.githubusercontent.com/u/83083846?v=4",
       "htmlUrl": "https://github.com/bzminer",
@@ -1331,6 +1284,49 @@
         "2026-11-26",
         "2026-11-30",
         "2026-12-03"
+      ],
+      "repoCount": 1
+    },
+    {
+      "login": "5bb55b",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179454876?v=4",
+      "htmlUrl": "https://github.com/5bb55b",
+      "commits": 40,
+      "repos": [
+        {
+          "repo": "kasplex/go-krc20d",
+          "commits": 40
+        }
+      ],
+      "firstCommitAt": "2025-11-10T10:06:39Z",
+      "firstCommitRepo": "kasplex/go-krc20d",
+      "lastCommitAt": "2026-10-29T02:25:36Z",
+      "activeDates": [
+        "2025-11-10",
+        "2025-12-12",
+        "2025-12-15",
+        "2025-12-16",
+        "2025-12-28",
+        "2026-01-13",
+        "2026-01-28",
+        "2026-01-30",
+        "2026-02-06",
+        "2026-02-09",
+        "2026-02-10",
+        "2026-03-02",
+        "2026-03-04",
+        "2026-03-31",
+        "2026-04-02",
+        "2026-04-03",
+        "2026-04-07",
+        "2026-04-09",
+        "2026-04-12",
+        "2026-04-13",
+        "2026-06-08",
+        "2026-06-16",
+        "2026-10-03",
+        "2026-10-12",
+        "2026-10-29"
       ],
       "repoCount": 1
     },
@@ -1908,6 +1904,28 @@
       "repoCount": 2
     },
     {
+      "login": "develsoftware",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8962939?v=4",
+      "htmlUrl": "https://github.com/develsoftware",
+      "commits": 6,
+      "repos": [
+        {
+          "repo": "develsoftware/GMinerRelease",
+          "commits": 6
+        }
+      ],
+      "firstCommitAt": "2026-07-14T13:51:49Z",
+      "firstCommitRepo": "develsoftware/GMinerRelease",
+      "lastCommitAt": "2026-12-04T12:59:44Z",
+      "activeDates": [
+        "2026-07-14",
+        "2026-08-25",
+        "2026-08-31",
+        "2026-12-04"
+      ],
+      "repoCount": 1
+    },
+    {
       "login": "scojen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/186877745?v=4",
       "htmlUrl": "https://github.com/scojen",
@@ -1967,27 +1985,6 @@
       "lastCommitAt": "2026-08-26T14:24:02Z",
       "activeDates": [
         "2026-08-26"
-      ],
-      "repoCount": 1
-    },
-    {
-      "login": "develsoftware",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8962939?v=4",
-      "htmlUrl": "https://github.com/develsoftware",
-      "commits": 4,
-      "repos": [
-        {
-          "repo": "develsoftware/GMinerRelease",
-          "commits": 4
-        }
-      ],
-      "firstCommitAt": "2026-07-14T13:51:49Z",
-      "firstCommitRepo": "develsoftware/GMinerRelease",
-      "lastCommitAt": "2026-08-31T14:22:38Z",
-      "activeDates": [
-        "2026-07-14",
-        "2026-08-25",
-        "2026-08-31"
       ],
       "repoCount": 1
     },

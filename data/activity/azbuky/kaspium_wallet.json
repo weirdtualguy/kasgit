@@ -1,16 +1,8 @@
 {
   "repo": "azbuky/kaspium_wallet",
-  "generatedAt": "2026-12-04T04:14:38.663213+00:00",
+  "generatedAt": "2026-12-05T11:55:33.998789+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-30",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-10-31",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-05",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Dart",
@@ -4037,6 +4037,13 @@
     },
     {
       "date": "2026-12-04",
+      "stars": 63,
+      "forks": 49,
+      "watchers": 8,
+      "openIssues": 40
+    },
+    {
+      "date": "2026-12-05",
       "stars": 63,
       "forks": 49,
       "watchers": 8,
