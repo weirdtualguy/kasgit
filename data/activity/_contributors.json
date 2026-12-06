@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:55:33.998789+00:00",
+  "generatedAt": "2026-12-06T11:52:11.767718+00:00",
   "lookbackDays": 400,
   "note": "Commit counts are cumulative over lookbackDays, not sliced by the dashboard's 7/30/90/365-day range selector. Only commits linked to a real GitHub account are included; commits from an email with no linked account are excluded, not attributed by guesswork. firstCommitAt is the earliest commit seen for that login within lookbackDays, used as a 'new contributor' signal on the front end \u2014 not a claim about their GitHub history before this window. activeDates is every distinct day (UTC) they committed to any tracked repo, used to compute real period-over-period distinct-contributor deltas.",
   "contributors": [
@@ -631,18 +631,17 @@
       "login": "thesheepcat",
       "avatarUrl": "https://avatars.githubusercontent.com/u/68336151?v=4",
       "htmlUrl": "https://github.com/thesheepcat",
-      "commits": 81,
+      "commits": 79,
       "repos": [
         {
           "repo": "thesheepcat/K-indexer",
-          "commits": 81
+          "commits": 79
         }
       ],
-      "firstCommitAt": "2025-11-01T11:40:19Z",
+      "firstCommitAt": "2025-11-02T17:44:13Z",
       "firstCommitRepo": "thesheepcat/K-indexer",
       "lastCommitAt": "2026-07-06T19:44:19Z",
       "activeDates": [
-        "2025-11-01",
         "2025-11-02",
         "2025-11-03",
         "2025-11-04",

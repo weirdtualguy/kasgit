@@ -1,16 +1,8 @@
 {
   "repo": "lAmeR1/kaspa-db-filler",
-  "generatedAt": "2026-12-05T11:55:33.998789+00:00",
+  "generatedAt": "2026-12-06T11:52:11.767718+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-10-31",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-01",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-06",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Python",
@@ -4043,6 +4043,13 @@
     },
     {
       "date": "2026-12-05",
+      "stars": 7,
+      "forks": 22,
+      "watchers": 3,
+      "openIssues": 2
+    },
+    {
+      "date": "2026-12-06",
       "stars": 7,
       "forks": 22,
       "watchers": 3,
