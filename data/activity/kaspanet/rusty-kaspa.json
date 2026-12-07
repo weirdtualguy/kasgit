@@ -1,23 +1,15 @@
 {
   "repo": "kaspanet/rusty-kaspa",
-  "generatedAt": "2026-12-06T11:52:11.767718+00:00",
+  "generatedAt": "2026-12-07T13:21:37.911988+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-11-01",
+      "date": "2025-11-02",
       "commits": 0,
       "prs": 0,
-      "issues": 1,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
-      "date": "2025-11-02",
-      "commits": 2,
-      "prs": 2,
       "issues": 0,
       "releases": 0,
-      "activeDevs": 2
+      "activeDevs": 0
     },
     {
       "date": "2025-11-03",
@@ -3207,6 +3199,14 @@
       "date": "2026-12-06",
       "commits": 0,
       "prs": 0,
+      "issues": 2,
+      "releases": 0,
+      "activeDevs": 0
+    },
+    {
+      "date": "2026-12-07",
+      "commits": 0,
+      "prs": 0,
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
@@ -4073,11 +4073,18 @@
       "forks": 313,
       "watchers": 74,
       "openIssues": 228
+    },
+    {
+      "date": "2026-12-07",
+      "stars": 882,
+      "forks": 312,
+      "watchers": 74,
+      "openIssues": 231
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 243,
+  "identifiedCommits": 241,
   "busFactor": 3,
   "topContributors": [
     {

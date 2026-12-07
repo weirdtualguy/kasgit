@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:52:11.767718+00:00",
+  "generatedAt": "2026-12-07T13:21:37.911988+00:00",
   "lookbackDays": 400,
   "note": "Commit counts are cumulative over lookbackDays, not sliced by the dashboard's 7/30/90/365-day range selector. Only commits linked to a real GitHub account are included; commits from an email with no linked account are excluded, not attributed by guesswork. firstCommitAt is the earliest commit seen for that login within lookbackDays, used as a 'new contributor' signal on the front end \u2014 not a claim about their GitHub history before this window. activeDates is every distinct day (UTC) they committed to any tracked repo, used to compute real period-over-period distinct-contributor deltas.",
   "contributors": [
@@ -675,16 +675,16 @@
       "login": "doktor83",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6808360?v=4",
       "htmlUrl": "https://github.com/doktor83",
-      "commits": 74,
+      "commits": 75,
       "repos": [
         {
           "repo": "doktor83/SRBMiner-Multi",
-          "commits": 74
+          "commits": 75
         }
       ],
       "firstCommitAt": "2025-11-03T13:18:40Z",
       "firstCommitRepo": "doktor83/SRBMiner-Multi",
-      "lastCommitAt": "2026-12-03T18:12:21Z",
+      "lastCommitAt": "2026-12-07T11:28:51Z",
       "activeDates": [
         "2025-11-03",
         "2025-11-06",
@@ -740,7 +740,8 @@
         "2026-11-22",
         "2026-11-26",
         "2026-11-29",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-07"
       ],
       "repoCount": 1
     },
@@ -1243,16 +1244,16 @@
       "login": "bzminer",
       "avatarUrl": "https://avatars.githubusercontent.com/u/83083846?v=4",
       "htmlUrl": "https://github.com/bzminer",
-      "commits": 40,
+      "commits": 41,
       "repos": [
         {
           "repo": "bzminer/bzminer",
-          "commits": 40
+          "commits": 41
         }
       ],
       "firstCommitAt": "2025-12-18T15:12:18Z",
       "firstCommitRepo": "bzminer/bzminer",
-      "lastCommitAt": "2026-12-03T16:19:27Z",
+      "lastCommitAt": "2026-12-07T01:20:57Z",
       "activeDates": [
         "2025-12-18",
         "2026-02-16",
@@ -1282,7 +1283,8 @@
         "2026-11-24",
         "2026-11-26",
         "2026-11-30",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-07"
       ],
       "repoCount": 1
     },
@@ -1875,34 +1877,6 @@
       "repoCount": 1
     },
     {
-      "login": "freshair18",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/139654058?v=4",
-      "htmlUrl": "https://github.com/freshair18",
-      "commits": 6,
-      "repos": [
-        {
-          "repo": "kaspanet/rusty-kaspa",
-          "commits": 5
-        },
-        {
-          "repo": "michaelsutton/argent",
-          "commits": 1
-        }
-      ],
-      "firstCommitAt": "2025-11-02T06:39:47Z",
-      "firstCommitRepo": "kaspanet/rusty-kaspa",
-      "lastCommitAt": "2026-11-19T14:55:33Z",
-      "activeDates": [
-        "2025-11-02",
-        "2025-11-13",
-        "2025-12-31",
-        "2026-01-01",
-        "2026-01-17",
-        "2026-11-19"
-      ],
-      "repoCount": 2
-    },
-    {
       "login": "develsoftware",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8962939?v=4",
       "htmlUrl": "https://github.com/develsoftware",
@@ -1921,27 +1895,6 @@
         "2026-08-25",
         "2026-08-31",
         "2026-12-04"
-      ],
-      "repoCount": 1
-    },
-    {
-      "login": "scojen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/186877745?v=4",
-      "htmlUrl": "https://github.com/scojen",
-      "commits": 6,
-      "repos": [
-        {
-          "repo": "KASPACOM/kaspacom-web-wallet",
-          "commits": 6
-        }
-      ],
-      "firstCommitAt": "2025-11-01T22:09:35Z",
-      "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
-      "lastCommitAt": "2025-11-11T18:38:31Z",
-      "activeDates": [
-        "2025-11-01",
-        "2025-11-05",
-        "2025-11-11"
       ],
       "repoCount": 1
     },
@@ -1969,6 +1922,33 @@
       "repoCount": 1
     },
     {
+      "login": "freshair18",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/139654058?v=4",
+      "htmlUrl": "https://github.com/freshair18",
+      "commits": 5,
+      "repos": [
+        {
+          "repo": "kaspanet/rusty-kaspa",
+          "commits": 4
+        },
+        {
+          "repo": "michaelsutton/argent",
+          "commits": 1
+        }
+      ],
+      "firstCommitAt": "2025-11-13T07:24:41Z",
+      "firstCommitRepo": "kaspanet/rusty-kaspa",
+      "lastCommitAt": "2026-11-19T14:55:33Z",
+      "activeDates": [
+        "2025-11-13",
+        "2025-12-31",
+        "2026-01-01",
+        "2026-01-17",
+        "2026-11-19"
+      ],
+      "repoCount": 2
+    },
+    {
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "htmlUrl": "https://github.com/apps/dependabot",
@@ -1984,6 +1964,26 @@
       "lastCommitAt": "2026-08-26T14:24:02Z",
       "activeDates": [
         "2026-08-26"
+      ],
+      "repoCount": 1
+    },
+    {
+      "login": "scojen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/186877745?v=4",
+      "htmlUrl": "https://github.com/scojen",
+      "commits": 5,
+      "repos": [
+        {
+          "repo": "KASPACOM/kaspacom-web-wallet",
+          "commits": 5
+        }
+      ],
+      "firstCommitAt": "2025-11-05T01:38:29Z",
+      "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
+      "lastCommitAt": "2025-11-11T18:38:31Z",
+      "activeDates": [
+        "2025-11-05",
+        "2025-11-11"
       ],
       "repoCount": 1
     },
@@ -2325,25 +2325,6 @@
       "lastCommitAt": "2025-11-11T14:52:24Z",
       "activeDates": [
         "2025-11-11"
-      ],
-      "repoCount": 1
-    },
-    {
-      "login": "x100111010",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/167847953?v=4",
-      "htmlUrl": "https://github.com/x100111010",
-      "commits": 1,
-      "repos": [
-        {
-          "repo": "kaspanet/rusty-kaspa",
-          "commits": 1
-        }
-      ],
-      "firstCommitAt": "2025-11-02T12:27:28Z",
-      "firstCommitRepo": "kaspanet/rusty-kaspa",
-      "lastCommitAt": "2025-11-02T12:27:28Z",
-      "activeDates": [
-        "2025-11-02"
       ],
       "repoCount": 1
     },
