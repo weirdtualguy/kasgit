@@ -1,16 +1,8 @@
 {
   "repo": "kaspanet/docs",
-  "generatedAt": "2026-12-08T14:23:35.835234+00:00",
+  "generatedAt": "2026-12-09T16:40:49.811034+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-03",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-04",
       "commits": 0,
@@ -3210,22 +3202,34 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-09",
+      "commits": 4,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 1
     }
   ],
-  "primaryLanguage": "MDX",
+  "primaryLanguage": "Lean",
   "languages": {
+    "Lean": 297104,
     "MDX": 195292,
+    "TeX": 63718,
     "TypeScript": 21778,
-    "TeX": 11938,
     "CSS": 10340,
-    "JavaScript": 1073
+    "Python": 2816,
+    "JavaScript": 1073,
+    "PowerShell": 216,
+    "Shell": 162
   },
   "topics": [],
   "license": null,
   "defaultBranch": "main",
   "homepage": "https://docs.kaspa.org",
   "createdAt": "2020-12-06T06:56:01Z",
-  "pushedAt": "2026-11-27T12:29:13Z",
+  "pushedAt": "2026-12-09T15:14:36Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4077,11 +4081,18 @@
       "forks": 28,
       "watchers": 7,
       "openIssues": 18
+    },
+    {
+      "date": "2026-12-09",
+      "stars": 69,
+      "forks": 28,
+      "watchers": 7,
+      "openIssues": 18
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 29,
+  "identifiedCommits": 33,
   "busFactor": 1,
   "topContributors": [
     {
@@ -4093,15 +4104,15 @@
       "commits": 6
     },
     {
+      "login": "someone235",
+      "commits": 4
+    },
+    {
       "login": "IzioDev",
       "commits": 2
     },
     {
       "login": "carlssonk",
-      "commits": 1
-    },
-    {
-      "login": "smartgoo",
       "commits": 1
     }
   ]

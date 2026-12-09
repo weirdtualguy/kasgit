@@ -1,16 +1,8 @@
 {
   "repo": "rigelminer/rigel",
-  "generatedAt": "2026-12-08T14:23:35.835234+00:00",
+  "generatedAt": "2026-12-09T16:40:49.811034+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-03",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-04",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-09",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": null,
@@ -4060,6 +4060,13 @@
     },
     {
       "date": "2026-12-08",
+      "stars": 290,
+      "forks": 21,
+      "watchers": 31,
+      "openIssues": 22
+    },
+    {
+      "date": "2026-12-09",
       "stars": 290,
       "forks": 21,
       "watchers": 31,

@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-08T14:23:35.835234+00:00",
+  "generatedAt": "2026-12-09T16:40:49.811034+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "doktor83/SRBMiner-Multi",
+      "name": "SRBMiner-MULTI v3.9.4",
+      "tag": "3.9.4",
+      "publishedAt": "2026-12-09T13:53:11Z",
+      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.4",
+      "prerelease": false
+    },
     {
       "repo": "bzminer/bzminer",
       "name": "BzMiner v100.93",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:23:35.835234+00:00",
+  "generatedAt": "2026-12-09T16:40:49.811034+00:00",
   "lookbackDays": 400,
   "orgs": [
     "kaspanet"
@@ -7,20 +7,12 @@
   "repoCount": 93,
   "series": [
     {
-      "date": "2025-11-03",
-      "commits": 1,
-      "prs": 1,
-      "issues": 2,
-      "releases": 0,
-      "activeDevs": 1
-    },
-    {
       "date": "2025-11-04",
-      "commits": 7,
+      "commits": 4,
       "prs": 1,
       "issues": 0,
       "releases": 0,
-      "activeDevs": 4
+      "activeDevs": 2
     },
     {
       "date": "2025-11-05",
@@ -3213,6 +3205,14 @@
       "issues": 2,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-09",
+      "commits": 8,
+      "prs": 3,
+      "issues": 0,
+      "releases": 1,
+      "activeDevs": 2
     }
   ],
   "partialDataRepos": {
@@ -3227,22 +3227,23 @@
     "Go": 7287198,
     "JavaScript": 5465641,
     "C": 2501435,
-    "Python": 2393100,
+    "Python": 2395916,
     "Dart": 2152675,
     "Jupyter Notebook": 1767442,
     "C++": 961857,
     "HTML": 723233,
     "SCSS": 392100,
+    "Lean": 297104,
     "MDX": 195292,
     "VHDL": 188774,
     "Assembly": 179160,
-    "Shell": 147216,
+    "Shell": 147378,
     "Tcl": 138059,
     "CSS": 114159,
+    "TeX": 112879,
     "SystemVerilog": 89980,
     "Sage": 79590,
     "Vue": 73743,
-    "TeX": 61099,
     "M4": 54645,
     "Solidity": 30760,
     "Makefile": 25162,
@@ -3252,7 +3253,7 @@
     "Groovy": 11492,
     "Less": 10781,
     "Tree-sitter Query": 10649,
-    "PowerShell": 8011,
+    "PowerShell": 8227,
     "CMake": 7101,
     "PLpgSQL": 4417,
     "Swift": 2455,
