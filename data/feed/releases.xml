@@ -4,7 +4,14 @@
     <title>Kaspa GitHub Ecosystem — Releases</title>
     <description>Recent releases across tracked Kaspa ecosystem repositories.</description>
     <link>https://github.com/kaspanet</link>
-    <lastBuildDate>Wed, 09 Dec 2026 16:40:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:07:23 +0000</lastBuildDate>
+    <item>
+      <title>bzminer/bzminer — BzMiner v100.94</title>
+      <link>https://github.com/bzminer/bzminer/releases/tag/v100.94</link>
+      <guid isPermaLink="true">https://github.com/bzminer/bzminer/releases/tag/v100.94</guid>
+      <pubDate>Thu, 10 Dec 2026 04:51:24 +0000</pubDate>
+      <description>v100.94</description>
+    </item>
     <item>
       <title>doktor83/SRBMiner-Multi — SRBMiner-MULTI v3.9.4</title>
       <link>https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.4</link>

@@ -1,16 +1,8 @@
 {
   "repo": "forbole/kastle",
-  "generatedAt": "2026-12-09T16:40:49.811034+00:00",
+  "generatedAt": "2026-12-10T18:07:23.849818+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-04",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-05",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-10",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "TypeScript",
@@ -3231,7 +3231,7 @@
   "defaultBranch": "main",
   "homepage": "https://kastle.cc",
   "createdAt": "2025-02-03T08:20:39Z",
-  "pushedAt": "2026-12-02T09:07:44Z",
+  "pushedAt": "2026-12-10T07:37:18Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4090,6 +4090,13 @@
       "forks": 3,
       "watchers": 2,
       "openIssues": 39
+    },
+    {
+      "date": "2026-12-10",
+      "stars": 15,
+      "forks": 3,
+      "watchers": 2,
+      "openIssues": 40
     }
   ],
   "starHistoryQuality": null,
