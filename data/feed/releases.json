@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-10T18:07:23.849818+00:00",
+  "generatedAt": "2026-12-11T19:30:49.989859+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "doktor83/SRBMiner-Multi",
+      "name": "SRBMiner-MULTI v3.9.5",
+      "tag": "3.9.5",
+      "publishedAt": "2026-12-11T17:59:58Z",
+      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.5",
+      "prerelease": false
+    },
     {
       "repo": "bzminer/bzminer",
       "name": "BzMiner v100.94",
@@ -1184,14 +1192,6 @@
       "tag": "v2.56.0",
       "publishedAt": "2026-06-15T10:53:16Z",
       "url": "https://github.com/forbole/kastle/releases/tag/v2.56.0",
-      "prerelease": false
-    },
-    {
-      "repo": "doktor83/SRBMiner-Multi",
-      "name": "SRBMiner-MULTI v3.3.8",
-      "tag": "3.3.8",
-      "publishedAt": "2026-06-13T22:11:04Z",
-      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.8",
       "prerelease": false
     }
   ]

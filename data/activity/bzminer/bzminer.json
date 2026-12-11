@@ -1,16 +1,8 @@
 {
   "repo": "bzminer/bzminer",
-  "generatedAt": "2026-12-10T18:07:23.849818+00:00",
+  "generatedAt": "2026-12-11T19:30:49.989859+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-05",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-06",
       "commits": 0,
@@ -3207,8 +3199,16 @@
       "date": "2026-12-10",
       "commits": 0,
       "prs": 0,
-      "issues": 0,
+      "issues": 1,
       "releases": 1,
+      "activeDevs": 0
+    },
+    {
+      "date": "2026-12-11",
+      "commits": 0,
+      "prs": 0,
+      "issues": 1,
+      "releases": 0,
       "activeDevs": 0
     }
   ],
@@ -4085,6 +4085,13 @@
       "forks": 39,
       "watchers": 28,
       "openIssues": 289
+    },
+    {
+      "date": "2026-12-11",
+      "stars": 305,
+      "forks": 39,
+      "watchers": 28,
+      "openIssues": 291
     }
   ],
   "starHistoryQuality": null,

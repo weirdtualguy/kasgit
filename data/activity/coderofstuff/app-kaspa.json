@@ -1,16 +1,8 @@
 {
   "repo": "coderofstuff/app-kaspa",
-  "generatedAt": "2026-12-10T18:07:23.849818+00:00",
+  "generatedAt": "2026-12-11T19:30:49.989859+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-05",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-06",
       "commits": 0,
@@ -3210,11 +3202,19 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-11",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "C",
   "languages": {
-    "C": 254820,
+    "C": 256237,
     "Python": 61350,
     "CMake": 7101,
     "Shell": 6065,
@@ -3227,7 +3227,7 @@
   "defaultBranch": "develop",
   "homepage": null,
   "createdAt": "2023-04-01T19:39:27Z",
-  "pushedAt": "2025-11-02T03:57:45Z",
+  "pushedAt": "2026-12-11T13:31:56Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4084,6 +4084,13 @@
       "date": "2026-12-10",
       "stars": 4,
       "forks": 5,
+      "watchers": 1,
+      "openIssues": 4
+    },
+    {
+      "date": "2026-12-11",
+      "stars": 4,
+      "forks": 6,
       "watchers": 1,
       "openIssues": 4
     }

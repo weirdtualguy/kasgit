@@ -1,23 +1,15 @@
 {
   "repo": "forbole/kastle",
-  "generatedAt": "2026-12-10T18:07:23.849818+00:00",
+  "generatedAt": "2026-12-11T19:30:49.989859+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-11-05",
+      "date": "2025-11-06",
       "commits": 0,
       "prs": 0,
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
-    },
-    {
-      "date": "2025-11-06",
-      "commits": 3,
-      "prs": 3,
-      "issues": 0,
-      "releases": 1,
-      "activeDevs": 2
     },
     {
       "date": "2025-11-07",
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-11",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "TypeScript",
@@ -4097,11 +4097,18 @@
       "forks": 3,
       "watchers": 2,
       "openIssues": 40
+    },
+    {
+      "date": "2026-12-11",
+      "stars": 15,
+      "forks": 3,
+      "watchers": 2,
+      "openIssues": 40
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 246,
+  "identifiedCommits": 243,
   "busFactor": 2,
   "topContributors": [
     {
@@ -4110,11 +4117,11 @@
     },
     {
       "login": "dadamu",
-      "commits": 66
+      "commits": 64
     },
     {
       "login": "forbole-release-please-bot[bot]",
-      "commits": 53
+      "commits": 52
     },
     {
       "login": "nicoletting",
