@@ -4,7 +4,14 @@
     <title>Kaspa GitHub Ecosystem — Releases</title>
     <description>Recent releases across tracked Kaspa ecosystem repositories.</description>
     <link>https://github.com/kaspanet</link>
-    <lastBuildDate>Fri, 11 Dec 2026 19:30:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:09:42 +0000</lastBuildDate>
+    <item>
+      <title>bzminer/bzminer — BzMiner v100.96</title>
+      <link>https://github.com/bzminer/bzminer/releases/tag/v100.96</link>
+      <guid isPermaLink="true">https://github.com/bzminer/bzminer/releases/tag/v100.96</guid>
+      <pubDate>Sat, 12 Dec 2026 05:38:35 +0000</pubDate>
+      <description>v100.96</description>
+    </item>
     <item>
       <title>doktor83/SRBMiner-Multi — SRBMiner-MULTI v3.9.5</title>
       <link>https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.5</link>
@@ -1040,13 +1047,6 @@
       <guid isPermaLink="true">https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.0.1</guid>
       <pubDate>Mon, 15 Jun 2026 19:14:22 +0000</pubDate>
       <description>v2.0.1</description>
-    </item>
-    <item>
-      <title>forbole/kastle — v2.56.0</title>
-      <link>https://github.com/forbole/kastle/releases/tag/v2.56.0</link>
-      <guid isPermaLink="true">https://github.com/forbole/kastle/releases/tag/v2.56.0</guid>
-      <pubDate>Mon, 15 Jun 2026 10:53:16 +0000</pubDate>
-      <description>v2.56.0</description>
     </item>
   </channel>
 </rss>

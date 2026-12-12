@@ -1,16 +1,8 @@
 {
   "repo": "kaspanet/kaspa-python-sdk",
-  "generatedAt": "2026-12-11T19:30:49.989859+00:00",
+  "generatedAt": "2026-12-12T18:09:42.429605+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-06",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-07",
       "commits": 0,
@@ -3210,12 +3202,20 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-12",
+      "commits": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 1
     }
   ],
   "primaryLanguage": "Python",
   "languages": {
-    "Python": 619841,
-    "Rust": 615352,
+    "Python": 600772,
+    "Rust": 598666,
     "Shell": 7041
   },
   "topics": [],
@@ -3223,7 +3223,7 @@
   "defaultBranch": "main",
   "homepage": "https://kaspanet.github.io/kaspa-python-sdk/latest/",
   "createdAt": "2026-01-19T15:41:25Z",
-  "pushedAt": "2026-11-24T21:21:36Z",
+  "pushedAt": "2026-12-12T11:35:31Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4096,16 +4096,23 @@
       "forks": 5,
       "watchers": 1,
       "openIssues": 18
+    },
+    {
+      "date": "2026-12-12",
+      "stars": 8,
+      "forks": 5,
+      "watchers": 1,
+      "openIssues": 18
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 68,
+  "identifiedCommits": 69,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "smartgoo",
-      "commits": 64
+      "commits": 65
     },
     {
       "login": "elldeeone",
