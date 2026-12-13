@@ -1,16 +1,8 @@
 {
   "repo": "brucelei/kaspa-wasm-sign",
-  "generatedAt": "2026-12-12T18:09:42.429605+00:00",
+  "generatedAt": "2026-12-13T17:38:52.639189+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-07",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-08",
       "commits": 0,
@@ -3205,6 +3197,14 @@
     },
     {
       "date": "2026-12-12",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
+    },
+    {
+      "date": "2026-12-13",
       "commits": 0,
       "prs": 0,
       "issues": 0,

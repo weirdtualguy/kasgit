@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:09:42.429605+00:00",
+  "generatedAt": "2026-12-13T17:38:52.639189+00:00",
   "lookbackDays": 400,
   "orgs": [
     "kaspanet"
@@ -7,20 +7,12 @@
   "repoCount": 93,
   "series": [
     {
-      "date": "2025-11-07",
-      "commits": 1,
-      "prs": 1,
-      "issues": 1,
-      "releases": 0,
-      "activeDevs": 1
-    },
-    {
       "date": "2025-11-08",
-      "commits": 2,
+      "commits": 0,
       "prs": 0,
       "issues": 0,
       "releases": 0,
-      "activeDevs": 1
+      "activeDevs": 0
     },
     {
       "date": "2025-11-09",
@@ -3213,6 +3205,14 @@
       "issues": 1,
       "releases": 1,
       "activeDevs": 2
+    },
+    {
+      "date": "2026-12-13",
+      "commits": 1,
+      "prs": 1,
+      "issues": 9,
+      "releases": 0,
+      "activeDevs": 1
     }
   ],
   "partialDataRepos": {
@@ -3223,7 +3223,7 @@
   },
   "languages": {
     "Rust": 24264435,
-    "TypeScript": 13243145,
+    "TypeScript": 13274348,
     "Go": 7287198,
     "JavaScript": 5441741,
     "C": 2502852,
@@ -3239,7 +3239,7 @@
     "Assembly": 179160,
     "Shell": 147378,
     "Tcl": 138059,
-    "CSS": 114159,
+    "CSS": 114070,
     "TeX": 112682,
     "SystemVerilog": 89980,
     "Sage": 79590,

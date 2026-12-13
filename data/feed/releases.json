@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:09:42.429605+00:00",
+  "generatedAt": "2026-12-13T17:38:52.639189+00:00",
   "lookbackDays": 180,
   "releases": [
     {
@@ -1176,22 +1176,6 @@
       "tag": "v2.0.0",
       "publishedAt": "2026-06-17T12:38:01Z",
       "url": "https://github.com/kaspanet/kaspa-python-sdk/releases/tag/v2.0.0",
-      "prerelease": false
-    },
-    {
-      "repo": "doktor83/SRBMiner-Multi",
-      "name": "SRBMiner-MULTI v3.3.9",
-      "tag": "3.3.9",
-      "publishedAt": "2026-06-15T20:51:08Z",
-      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.3.9",
-      "prerelease": false
-    },
-    {
-      "repo": "kaspanet/rusty-kaspa",
-      "name": "Mainnet Toccata Release - v2.0.1",
-      "tag": "v2.0.1",
-      "publishedAt": "2026-06-15T19:14:22Z",
-      "url": "https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.0.1",
       "prerelease": false
     }
   ]
