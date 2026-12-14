@@ -1,16 +1,8 @@
 {
   "repo": "forbole/kastle",
-  "generatedAt": "2026-12-13T17:38:52.639189+00:00",
+  "generatedAt": "2026-12-14T19:11:36.808394+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-08",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-09",
       "commits": 0,
@@ -3210,12 +3202,20 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-14",
+      "commits": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 1
     }
   ],
   "primaryLanguage": "TypeScript",
   "languages": {
-    "TypeScript": 4321440,
-    "JavaScript": 601893,
+    "TypeScript": 4345275,
+    "JavaScript": 602306,
     "Python": 38915,
     "HTML": 3839,
     "CSS": 1069
@@ -3231,7 +3231,7 @@
   "defaultBranch": "main",
   "homepage": "https://kastle.cc",
   "createdAt": "2025-02-03T08:20:39Z",
-  "pushedAt": "2026-12-13T10:34:01Z",
+  "pushedAt": "2026-12-14T10:22:33Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4118,16 +4118,23 @@
       "forks": 3,
       "watchers": 2,
       "openIssues": 42
+    },
+    {
+      "date": "2026-12-14",
+      "stars": 15,
+      "forks": 3,
+      "watchers": 2,
+      "openIssues": 43
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 243,
+  "identifiedCommits": 245,
   "busFactor": 2,
   "topContributors": [
     {
       "login": "leobragaz",
-      "commits": 110
+      "commits": 112
     },
     {
       "login": "dadamu",

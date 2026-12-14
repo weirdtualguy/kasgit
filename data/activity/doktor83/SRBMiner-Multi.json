@@ -1,16 +1,8 @@
 {
   "repo": "doktor83/SRBMiner-Multi",
-  "generatedAt": "2026-12-13T17:38:52.639189+00:00",
+  "generatedAt": "2026-12-14T19:11:36.808394+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-08",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-09",
       "commits": 0,
@@ -3205,6 +3197,14 @@
     },
     {
       "date": "2026-12-13",
+      "commits": 1,
+      "prs": 0,
+      "issues": 0,
+      "releases": 1,
+      "activeDevs": 1
+    },
+    {
+      "date": "2026-12-14",
       "commits": 0,
       "prs": 0,
       "issues": 0,
@@ -3223,7 +3223,7 @@
   "defaultBranch": "master",
   "homepage": "http://www.srbminer.com",
   "createdAt": "2019-09-09T06:41:09Z",
-  "pushedAt": "2026-12-11T17:59:58Z",
+  "pushedAt": "2026-12-13T19:25:37Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4103,16 +4103,23 @@
       "forks": 175,
       "watchers": 89,
       "openIssues": 32
+    },
+    {
+      "date": "2026-12-14",
+      "stars": 811,
+      "forks": 175,
+      "watchers": 88,
+      "openIssues": 32
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 76,
+  "identifiedCommits": 77,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "doktor83",
-      "commits": 76
+      "commits": 77
     }
   ]
 }

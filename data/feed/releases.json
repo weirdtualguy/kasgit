@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2026-12-13T17:38:52.639189+00:00",
+  "generatedAt": "2026-12-14T19:11:36.808394+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "bzminer/bzminer",
+      "name": "BzMiner v100.97",
+      "tag": "v100.97",
+      "publishedAt": "2026-12-14T18:45:20Z",
+      "url": "https://github.com/bzminer/bzminer/releases/tag/v100.97",
+      "prerelease": false
+    },
+    {
+      "repo": "supertypo/simply-kaspa-indexer",
+      "name": "v2.4.0",
+      "tag": "v2.4.0",
+      "publishedAt": "2026-12-14T00:48:09Z",
+      "url": "https://github.com/supertypo/simply-kaspa-indexer/releases/tag/v2.4.0",
+      "prerelease": false
+    },
+    {
+      "repo": "doktor83/SRBMiner-Multi",
+      "name": "SRBMiner-MULTI v3.9.6",
+      "tag": "3.9.6",
+      "publishedAt": "2026-12-13T19:25:38Z",
+      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.6",
+      "prerelease": false
+    },
     {
       "repo": "bzminer/bzminer",
       "name": "BzMiner v100.96",
@@ -1168,14 +1192,6 @@
       "tag": "v25.0.0b6",
       "publishedAt": "2026-06-17T22:41:11Z",
       "url": "https://github.com/bzminer/bzminer/releases/tag/v25.0.0b6",
-      "prerelease": false
-    },
-    {
-      "repo": "kaspanet/kaspa-python-sdk",
-      "name": "2.0.0",
-      "tag": "v2.0.0",
-      "publishedAt": "2026-06-17T12:38:01Z",
-      "url": "https://github.com/kaspanet/kaspa-python-sdk/releases/tag/v2.0.0",
       "prerelease": false
     }
   ]

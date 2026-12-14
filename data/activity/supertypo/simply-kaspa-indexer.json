@@ -1,16 +1,8 @@
 {
   "repo": "supertypo/simply-kaspa-indexer",
-  "generatedAt": "2026-12-13T17:38:52.639189+00:00",
+  "generatedAt": "2026-12-14T19:11:36.808394+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-08",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-09",
       "commits": 0,
@@ -3210,11 +3202,19 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-14",
+      "commits": 19,
+      "prs": 9,
+      "issues": 0,
+      "releases": 1,
+      "activeDevs": 1
     }
   ],
   "primaryLanguage": "Rust",
   "languages": {
-    "Rust": 194398,
+    "Rust": 209414,
     "Shell": 3537,
     "PLpgSQL": 3038,
     "Dockerfile": 1763
@@ -3224,7 +3224,7 @@
   "defaultBranch": "main",
   "homepage": null,
   "createdAt": "2024-12-16T17:21:23Z",
-  "pushedAt": "2026-07-08T21:29:02Z",
+  "pushedAt": "2026-12-14T00:48:09Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4104,16 +4104,23 @@
       "forks": 23,
       "watchers": 3,
       "openIssues": 5
+    },
+    {
+      "date": "2026-12-14",
+      "stars": 29,
+      "forks": 24,
+      "watchers": 3,
+      "openIssues": 5
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 78,
+  "identifiedCommits": 97,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "supertypo",
-      "commits": 78
+      "commits": 97
     }
   ]
 }
