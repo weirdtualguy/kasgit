@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-14T19:11:36.808394+00:00",
+  "generatedAt": "2026-12-15T23:03:08.522486+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "doktor83/SRBMiner-Multi",
+      "name": "SRBMiner-MULTI v3.9.7",
+      "tag": "3.9.7",
+      "publishedAt": "2026-12-15T13:08:47Z",
+      "url": "https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.7",
+      "prerelease": false
+    },
+    {
+      "repo": "forbole/kastle",
+      "name": "v2.64.1",
+      "tag": "v2.64.1",
+      "publishedAt": "2026-12-15T02:00:14Z",
+      "url": "https://github.com/forbole/kastle/releases/tag/v2.64.1",
+      "prerelease": false
+    },
     {
       "repo": "bzminer/bzminer",
       "name": "BzMiner v100.97",
@@ -1169,30 +1185,6 @@
       "publishedAt": "2026-06-22T00:57:04Z",
       "url": "https://github.com/bzminer/bzminer/releases/tag/v25.0.0b7",
       "prerelease": true
-    },
-    {
-      "repo": "kaspanet/kaspa-python-sdk",
-      "name": "2.0.1",
-      "tag": "v2.0.1",
-      "publishedAt": "2026-06-18T13:06:52Z",
-      "url": "https://github.com/kaspanet/kaspa-python-sdk/releases/tag/v2.0.1",
-      "prerelease": false
-    },
-    {
-      "repo": "forbole/kastle",
-      "name": "v2.57.0",
-      "tag": "v2.57.0",
-      "publishedAt": "2026-06-18T11:24:19Z",
-      "url": "https://github.com/forbole/kastle/releases/tag/v2.57.0",
-      "prerelease": false
-    },
-    {
-      "repo": "bzminer/bzminer",
-      "name": "BzMiner v25.0.0b6 BETA",
-      "tag": "v25.0.0b6",
-      "publishedAt": "2026-06-17T22:41:11Z",
-      "url": "https://github.com/bzminer/bzminer/releases/tag/v25.0.0b6",
-      "prerelease": false
     }
   ]
 }

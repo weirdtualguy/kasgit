@@ -4,7 +4,21 @@
     <title>Kaspa GitHub Ecosystem — Releases</title>
     <description>Recent releases across tracked Kaspa ecosystem repositories.</description>
     <link>https://github.com/kaspanet</link>
-    <lastBuildDate>Mon, 14 Dec 2026 19:11:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:03:08 +0000</lastBuildDate>
+    <item>
+      <title>doktor83/SRBMiner-Multi — SRBMiner-MULTI v3.9.7</title>
+      <link>https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.7</link>
+      <guid isPermaLink="true">https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.7</guid>
+      <pubDate>Tue, 15 Dec 2026 13:08:47 +0000</pubDate>
+      <description>3.9.7</description>
+    </item>
+    <item>
+      <title>forbole/kastle — v2.64.1</title>
+      <link>https://github.com/forbole/kastle/releases/tag/v2.64.1</link>
+      <guid isPermaLink="true">https://github.com/forbole/kastle/releases/tag/v2.64.1</guid>
+      <pubDate>Tue, 15 Dec 2026 02:00:14 +0000</pubDate>
+      <description>v2.64.1</description>
+    </item>
     <item>
       <title>bzminer/bzminer — BzMiner v100.97</title>
       <link>https://github.com/bzminer/bzminer/releases/tag/v100.97</link>
@@ -1026,27 +1040,6 @@
       <guid isPermaLink="true">https://github.com/bzminer/bzminer/releases/tag/v25.0.0b7</guid>
       <pubDate>Mon, 22 Jun 2026 00:57:04 +0000</pubDate>
       <description>v25.0.0b7</description>
-    </item>
-    <item>
-      <title>kaspanet/kaspa-python-sdk — 2.0.1</title>
-      <link>https://github.com/kaspanet/kaspa-python-sdk/releases/tag/v2.0.1</link>
-      <guid isPermaLink="true">https://github.com/kaspanet/kaspa-python-sdk/releases/tag/v2.0.1</guid>
-      <pubDate>Thu, 18 Jun 2026 13:06:52 +0000</pubDate>
-      <description>v2.0.1</description>
-    </item>
-    <item>
-      <title>forbole/kastle — v2.57.0</title>
-      <link>https://github.com/forbole/kastle/releases/tag/v2.57.0</link>
-      <guid isPermaLink="true">https://github.com/forbole/kastle/releases/tag/v2.57.0</guid>
-      <pubDate>Thu, 18 Jun 2026 11:24:19 +0000</pubDate>
-      <description>v2.57.0</description>
-    </item>
-    <item>
-      <title>bzminer/bzminer — BzMiner v25.0.0b6 BETA</title>
-      <link>https://github.com/bzminer/bzminer/releases/tag/v25.0.0b6</link>
-      <guid isPermaLink="true">https://github.com/bzminer/bzminer/releases/tag/v25.0.0b6</guid>
-      <pubDate>Wed, 17 Jun 2026 22:41:11 +0000</pubDate>
-      <description>v25.0.0b6</description>
     </item>
   </channel>
 </rss>

@@ -1,23 +1,15 @@
 {
   "repo": "kasplex/go-krc20d",
-  "generatedAt": "2026-12-14T19:11:36.808394+00:00",
+  "generatedAt": "2026-12-15T23:03:08.522486+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-11-09",
+      "date": "2025-11-10",
       "commits": 0,
       "prs": 0,
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
-    },
-    {
-      "date": "2025-11-10",
-      "commits": 1,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 1
     },
     {
       "date": "2025-11-11",
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-15",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Go",
@@ -4118,16 +4118,23 @@
       "forks": 1,
       "watchers": 1,
       "openIssues": 1
+    },
+    {
+      "date": "2026-12-15",
+      "stars": 1,
+      "forks": 1,
+      "watchers": 1,
+      "openIssues": 1
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 41,
+  "identifiedCommits": 40,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "5bb55b",
-      "commits": 40
+      "commits": 39
     },
     {
       "login": "Silentpartnercoding",
