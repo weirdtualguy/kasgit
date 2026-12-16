@@ -1,23 +1,15 @@
 {
   "repo": "kaspanet/rusty-kaspa",
-  "generatedAt": "2026-12-15T23:03:08.522486+00:00",
+  "generatedAt": "2026-12-16T14:21:39.170328+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-11-10",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
       "date": "2025-11-11",
-      "commits": 3,
-      "prs": 3,
+      "commits": 1,
+      "prs": 1,
       "issues": 0,
       "releases": 0,
-      "activeDevs": 3
+      "activeDevs": 1
     },
     {
       "date": "2025-11-12",
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-16",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "Rust",
@@ -3235,7 +3235,7 @@
   "defaultBranch": "master",
   "homepage": null,
   "createdAt": "2022-07-17T23:32:26Z",
-  "pushedAt": "2026-12-13T11:40:55Z",
+  "pushedAt": "2026-12-16T11:41:52Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4136,20 +4136,27 @@
       "forks": 316,
       "watchers": 75,
       "openIssues": 234
+    },
+    {
+      "date": "2026-12-16",
+      "stars": 887,
+      "forks": 316,
+      "watchers": 75,
+      "openIssues": 234
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 241,
+  "identifiedCommits": 239,
   "busFactor": 3,
   "topContributors": [
     {
       "login": "someone235",
-      "commits": 64
+      "commits": 63
     },
     {
       "login": "michaelsutton",
-      "commits": 52
+      "commits": 51
     },
     {
       "login": "IzioDev",

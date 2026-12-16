@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:03:08.522486+00:00",
+  "generatedAt": "2026-12-16T14:21:39.170328+00:00",
   "lookbackDays": 400,
   "orgs": [
     "kaspanet"
@@ -7,20 +7,12 @@
   "repoCount": 93,
   "series": [
     {
-      "date": "2025-11-10",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
       "date": "2025-11-11",
-      "commits": 10,
-      "prs": 9,
+      "commits": 8,
+      "prs": 7,
       "issues": 0,
       "releases": 0,
-      "activeDevs": 5
+      "activeDevs": 3
     },
     {
       "date": "2025-11-12",
@@ -3213,6 +3205,14 @@
       "issues": 1,
       "releases": 2,
       "activeDevs": 3
+    },
+    {
+      "date": "2026-12-16",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "partialDataRepos": {

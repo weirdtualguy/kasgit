@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:03:08.522486+00:00",
+  "generatedAt": "2026-12-16T14:21:39.170328+00:00",
   "lookbackDays": 400,
   "note": "Commit counts are cumulative over lookbackDays, not sliced by the dashboard's 7/30/90/365-day range selector. Only commits linked to a real GitHub account are included; commits from an email with no linked account are excluded, not attributed by guesswork. firstCommitAt is the earliest commit seen for that login within lookbackDays, used as a 'new contributor' signal on the front end \u2014 not a claim about their GitHub history before this window. activeDates is every distinct day (UTC) they committed to any tracked repo, used to compute real period-over-period distinct-contributor deltas.",
   "contributors": [
@@ -105,7 +105,7 @@
       "login": "someone235",
       "avatarUrl": "https://avatars.githubusercontent.com/u/784957?v=4",
       "htmlUrl": "https://github.com/someone235",
-      "commits": 217,
+      "commits": 216,
       "repos": [
         {
           "repo": "kaspanet/silverscript",
@@ -113,7 +113,7 @@
         },
         {
           "repo": "kaspanet/rusty-kaspa",
-          "commits": 64
+          "commits": 63
         },
         {
           "repo": "kaspanet/docs",
@@ -136,11 +136,10 @@
           "commits": 1
         }
       ],
-      "firstCommitAt": "2025-11-11T13:00:08Z",
+      "firstCommitAt": "2025-11-12T04:08:33Z",
       "firstCommitRepo": "kaspanet/rusty-kaspa",
       "lastCommitAt": "2026-12-11T11:15:04Z",
       "activeDates": [
-        "2025-11-11",
         "2025-11-12",
         "2025-11-14",
         "2025-11-27",
@@ -237,7 +236,7 @@
       "login": "michaelsutton",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6299204?v=4",
       "htmlUrl": "https://github.com/michaelsutton",
-      "commits": 213,
+      "commits": 212,
       "repos": [
         {
           "repo": "michaelsutton/argent",
@@ -245,7 +244,7 @@
         },
         {
           "repo": "kaspanet/rusty-kaspa",
-          "commits": 52
+          "commits": 51
         },
         {
           "repo": "kaspanet/silverscript",
@@ -276,11 +275,10 @@
           "commits": 1
         }
       ],
-      "firstCommitAt": "2025-11-11T13:56:59Z",
+      "firstCommitAt": "2025-12-02T09:17:17Z",
       "firstCommitRepo": "kaspanet/rusty-kaspa",
       "lastCommitAt": "2026-12-04T13:02:29Z",
       "activeDates": [
-        "2025-11-11",
         "2025-12-02",
         "2025-12-23",
         "2025-12-25",
