@@ -1,20 +1,12 @@
 {
   "repo": "kaspanet/rusty-kaspa",
-  "generatedAt": "2026-12-16T14:21:39.170328+00:00",
+  "generatedAt": "2026-12-17T09:47:28.139573+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-11-11",
+      "date": "2025-11-12",
       "commits": 1,
       "prs": 1,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 1
-    },
-    {
-      "date": "2025-11-12",
-      "commits": 2,
-      "prs": 2,
       "issues": 0,
       "releases": 0,
       "activeDevs": 1
@@ -3205,6 +3197,14 @@
     },
     {
       "date": "2026-12-16",
+      "commits": 1,
+      "prs": 1,
+      "issues": 0,
+      "releases": 1,
+      "activeDevs": 1
+    },
+    {
+      "date": "2026-12-17",
       "commits": 0,
       "prs": 0,
       "issues": 0,
@@ -3214,7 +3214,7 @@
   ],
   "primaryLanguage": "Rust",
   "languages": {
-    "Rust": 8825024,
+    "Rust": 8927463,
     "JavaScript": 153211,
     "Jupyter Notebook": 142013,
     "Assembly": 49527,
@@ -3235,7 +3235,7 @@
   "defaultBranch": "master",
   "homepage": null,
   "createdAt": "2022-07-17T23:32:26Z",
-  "pushedAt": "2026-12-16T11:41:52Z",
+  "pushedAt": "2026-12-16T14:35:59Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4143,16 +4143,23 @@
       "forks": 316,
       "watchers": 75,
       "openIssues": 234
+    },
+    {
+      "date": "2026-12-17",
+      "stars": 887,
+      "forks": 316,
+      "watchers": 75,
+      "openIssues": 233
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 239,
+  "identifiedCommits": 238,
   "busFactor": 3,
   "topContributors": [
     {
       "login": "someone235",
-      "commits": 63
+      "commits": 62
     },
     {
       "login": "michaelsutton",
@@ -4160,7 +4167,7 @@
     },
     {
       "login": "IzioDev",
-      "commits": 31
+      "commits": 32
     },
     {
       "login": "biryukovmaxim",

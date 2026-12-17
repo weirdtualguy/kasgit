@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-16T14:21:39.170328+00:00",
+  "generatedAt": "2026-12-17T09:47:28.139573+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "bzminer/bzminer",
+      "name": "BzMiner v100.98",
+      "tag": "v100.98",
+      "publishedAt": "2026-12-16T22:10:55Z",
+      "url": "https://github.com/bzminer/bzminer/releases/tag/v100.98",
+      "prerelease": false
+    },
+    {
+      "repo": "kaspanet/rusty-kaspa",
+      "name": "Rusty Kaspa v2.3.0",
+      "tag": "v2.3.0",
+      "publishedAt": "2026-12-16T14:37:03Z",
+      "url": "https://github.com/kaspanet/rusty-kaspa/releases/tag/v2.3.0",
+      "prerelease": false
+    },
     {
       "repo": "doktor83/SRBMiner-Multi",
       "name": "SRBMiner-MULTI v3.9.7",
