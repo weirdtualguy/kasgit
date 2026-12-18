@@ -1,20 +1,12 @@
 {
   "repo": "KASPACOM/kaspacom-web-wallet",
-  "generatedAt": "2026-12-17T09:47:28.139573+00:00",
+  "generatedAt": "2026-12-18T09:34:02.867293+00:00",
   "lookbackDays": 400,
   "series": [
     {
-      "date": "2025-11-12",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
-    {
       "date": "2025-11-13",
-      "commits": 5,
-      "prs": 4,
+      "commits": 4,
+      "prs": 3,
       "issues": 0,
       "releases": 0,
       "activeDevs": 2
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-18",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "TypeScript",
@@ -4132,11 +4132,18 @@
       "forks": 1,
       "watchers": 2,
       "openIssues": 4
+    },
+    {
+      "date": "2026-12-18",
+      "stars": 11,
+      "forks": 1,
+      "watchers": 2,
+      "openIssues": 4
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 511,
+  "identifiedCommits": 510,
   "busFactor": 1,
   "topContributors": [
     {

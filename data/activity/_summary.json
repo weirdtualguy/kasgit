@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:47:28.139573+00:00",
+  "generatedAt": "2026-12-18T09:34:02.867293+00:00",
   "lookbackDays": 400,
   "orgs": [
     "kaspanet"
@@ -7,20 +7,12 @@
   "repoCount": 93,
   "series": [
     {
-      "date": "2025-11-12",
-      "commits": 28,
-      "prs": 4,
-      "issues": 2,
-      "releases": 0,
-      "activeDevs": 3
-    },
-    {
       "date": "2025-11-13",
-      "commits": 18,
-      "prs": 7,
+      "commits": 16,
+      "prs": 5,
       "issues": 3,
       "releases": 1,
-      "activeDevs": 5
+      "activeDevs": 4
     },
     {
       "date": "2025-11-14",
@@ -3208,9 +3200,17 @@
     },
     {
       "date": "2026-12-17",
+      "commits": 5,
+      "prs": 4,
+      "issues": 0,
+      "releases": 1,
+      "activeDevs": 3
+    },
+    {
+      "date": "2026-12-18",
       "commits": 0,
       "prs": 0,
-      "issues": 0,
+      "issues": 1,
       "releases": 0,
       "activeDevs": 0
     }
@@ -3222,10 +3222,10 @@
     "releases": []
   },
   "languages": {
-    "Rust": 24381890,
+    "Rust": 24388051,
     "TypeScript": 13355636,
     "Go": 7287198,
-    "JavaScript": 5442154,
+    "JavaScript": 5440600,
     "C": 2502852,
     "Python": 2376847,
     "Dart": 2152675,
@@ -3252,7 +3252,6 @@
     "Cuda": 12915,
     "Groovy": 11492,
     "Less": 10781,
-    "Tree-sitter Query": 10649,
     "PowerShell": 8227,
     "CMake": 7101,
     "PLpgSQL": 4417,

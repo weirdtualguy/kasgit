@@ -1,16 +1,8 @@
 {
   "repo": "kaspanet/silverscript",
-  "generatedAt": "2026-12-17T09:47:28.139573+00:00",
+  "generatedAt": "2026-12-18T09:34:02.867293+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-12",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-13",
       "commits": 0,
@@ -3205,6 +3197,14 @@
     },
     {
       "date": "2026-12-17",
+      "commits": 2,
+      "prs": 2,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 2
+    },
+    {
+      "date": "2026-12-18",
       "commits": 0,
       "prs": 0,
       "issues": 0,
@@ -3214,10 +3214,9 @@
   ],
   "primaryLanguage": "Rust",
   "languages": {
-    "Rust": 2459005,
-    "JavaScript": 212670,
+    "Rust": 2459265,
+    "JavaScript": 211116,
     "TypeScript": 10739,
-    "Tree-sitter Query": 10649,
     "Lua": 1765,
     "Shell": 1199
   },
@@ -3226,7 +3225,7 @@
   "defaultBranch": "master",
   "homepage": null,
   "createdAt": "2026-01-29T11:47:13Z",
-  "pushedAt": "2026-11-23T22:02:08Z",
+  "pushedAt": "2026-12-17T14:11:02Z",
   "dataQuality": {
     "commits": {
       "status": "complete",
@@ -4141,20 +4140,27 @@
       "forks": 35,
       "watchers": 6,
       "openIssues": 45
+    },
+    {
+      "date": "2026-12-18",
+      "stars": 59,
+      "forks": 36,
+      "watchers": 6,
+      "openIssues": 44
     }
   ],
   "starHistoryQuality": null,
   "archived": false,
-  "identifiedCommits": 185,
+  "identifiedCommits": 187,
   "busFactor": 1,
   "topContributors": [
     {
       "login": "someone235",
-      "commits": 142
+      "commits": 143
     },
     {
       "login": "michaelsutton",
-      "commits": 20
+      "commits": 21
     },
     {
       "login": "IzioDev",
