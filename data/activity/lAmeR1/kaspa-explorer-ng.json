@@ -1,16 +1,8 @@
 {
   "repo": "lAmeR1/kaspa-explorer-ng",
-  "generatedAt": "2026-12-18T09:34:02.867293+00:00",
+  "generatedAt": "2026-12-19T09:11:07.229754+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-13",
-      "commits": 9,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 1
-    },
     {
       "date": "2025-11-14",
       "commits": 3,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-19",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "TypeScript",
@@ -4135,6 +4135,13 @@
     },
     {
       "date": "2026-12-18",
+      "stars": 13,
+      "forks": 4,
+      "watchers": 3,
+      "openIssues": 5
+    },
+    {
+      "date": "2026-12-19",
       "stars": 13,
       "forks": 4,
       "watchers": 3,

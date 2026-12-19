@@ -4,7 +4,21 @@
     <title>Kaspa GitHub Ecosystem — Releases</title>
     <description>Recent releases across tracked Kaspa ecosystem repositories.</description>
     <link>https://github.com/kaspanet</link>
-    <lastBuildDate>Fri, 18 Dec 2026 09:34:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:11:07 +0000</lastBuildDate>
+    <item>
+      <title>kaspanet/silverscript — Silverscript v1.0.3</title>
+      <link>https://github.com/kaspanet/silverscript/releases/tag/v1.0.3</link>
+      <guid isPermaLink="true">https://github.com/kaspanet/silverscript/releases/tag/v1.0.3</guid>
+      <pubDate>Sat, 19 Dec 2026 05:49:23 +0000</pubDate>
+      <description>v1.0.3</description>
+    </item>
+    <item>
+      <title>bzminer/bzminer — BzMiner v100.99</title>
+      <link>https://github.com/bzminer/bzminer/releases/tag/v100.99</link>
+      <guid isPermaLink="true">https://github.com/bzminer/bzminer/releases/tag/v100.99</guid>
+      <pubDate>Fri, 18 Dec 2026 22:53:12 +0000</pubDate>
+      <description>v100.99</description>
+    </item>
     <item>
       <title>doktor83/SRBMiner-Multi — SRBMiner-MULTI v3.9.8</title>
       <link>https://github.com/doktor83/SRBMiner-Multi/releases/tag/3.9.8</link>
@@ -1040,20 +1054,6 @@
       <guid isPermaLink="true">https://github.com/kaspa-ng/kaspa-rest-server/releases/tag/v2.2.0</guid>
       <pubDate>Tue, 23 Jun 2026 20:54:49 +0000</pubDate>
       <description>v2.2.0</description>
-    </item>
-    <item>
-      <title>supertypo/simply-kaspa-indexer — v2.2.0</title>
-      <link>https://github.com/supertypo/simply-kaspa-indexer/releases/tag/v2.2.0</link>
-      <guid isPermaLink="true">https://github.com/supertypo/simply-kaspa-indexer/releases/tag/v2.2.0</guid>
-      <pubDate>Tue, 23 Jun 2026 18:28:40 +0000</pubDate>
-      <description>v2.2.0</description>
-    </item>
-    <item>
-      <title>kasplex/go-krc20d — for-docker-compose-kaspad-2.0.1-only</title>
-      <link>https://github.com/kasplex/go-krc20d/releases/tag/docker-compose-kaspad-2.0.1</link>
-      <guid isPermaLink="true">https://github.com/kasplex/go-krc20d/releases/tag/docker-compose-kaspad-2.0.1</guid>
-      <pubDate>Mon, 22 Jun 2026 09:11:24 +0000</pubDate>
-      <description>docker-compose-kaspad-2.0.1</description>
     </item>
   </channel>
 </rss>

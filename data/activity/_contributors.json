@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:34:02.867293+00:00",
+  "generatedAt": "2026-12-19T09:11:07.229754+00:00",
   "lookbackDays": 400,
   "note": "Commit counts are cumulative over lookbackDays, not sliced by the dashboard's 7/30/90/365-day range selector. Only commits linked to a real GitHub account are included; commits from an email with no linked account are excluded, not attributed by guesswork. firstCommitAt is the earliest commit seen for that login within lookbackDays, used as a 'new contributor' signal on the front end \u2014 not a claim about their GitHub history before this window. activeDates is every distinct day (UTC) they committed to any tracked repo, used to compute real period-over-period distinct-contributor deltas.",
   "contributors": [
@@ -105,7 +105,7 @@
       "login": "someone235",
       "avatarUrl": "https://avatars.githubusercontent.com/u/784957?v=4",
       "htmlUrl": "https://github.com/someone235",
-      "commits": 215,
+      "commits": 214,
       "repos": [
         {
           "repo": "kaspanet/silverscript",
@@ -113,7 +113,7 @@
         },
         {
           "repo": "kaspanet/rusty-kaspa",
-          "commits": 61
+          "commits": 60
         },
         {
           "repo": "kaspanet/docs",
@@ -136,11 +136,10 @@
           "commits": 1
         }
       ],
-      "firstCommitAt": "2025-11-14T04:40:17Z",
+      "firstCommitAt": "2025-11-27T18:33:03Z",
       "firstCommitRepo": "kaspanet/rusty-kaspa",
       "lastCommitAt": "2026-12-17T14:11:02Z",
       "activeDates": [
-        "2025-11-14",
         "2025-11-27",
         "2025-12-21",
         "2026-01-01",
@@ -963,18 +962,17 @@
       "login": "dadamu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26020018?v=4",
       "htmlUrl": "https://github.com/dadamu",
-      "commits": 61,
+      "commits": 60,
       "repos": [
         {
           "repo": "forbole/kastle",
-          "commits": 61
+          "commits": 60
         }
       ],
-      "firstCommitAt": "2025-11-14T07:18:04Z",
+      "firstCommitAt": "2025-11-17T07:05:47Z",
       "firstCommitRepo": "forbole/kastle",
       "lastCommitAt": "2026-07-10T09:56:24Z",
       "activeDates": [
-        "2025-11-14",
         "2025-11-17",
         "2025-12-16",
         "2025-12-17",
@@ -1063,55 +1061,20 @@
       "repoCount": 1
     },
     {
-      "login": "thesheepcat",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/68336151?v=4",
-      "htmlUrl": "https://github.com/thesheepcat",
-      "commits": 53,
-      "repos": [
-        {
-          "repo": "thesheepcat/K-indexer",
-          "commits": 53
-        }
-      ],
-      "firstCommitAt": "2025-11-13T19:26:04Z",
-      "firstCommitRepo": "thesheepcat/K-indexer",
-      "lastCommitAt": "2026-07-06T19:44:19Z",
-      "activeDates": [
-        "2025-11-13",
-        "2025-11-20",
-        "2025-11-22",
-        "2025-11-23",
-        "2025-11-26",
-        "2025-11-27",
-        "2025-11-29",
-        "2025-12-13",
-        "2025-12-24",
-        "2026-01-04",
-        "2026-01-05",
-        "2026-01-06",
-        "2026-02-14",
-        "2026-02-15",
-        "2026-07-05",
-        "2026-07-06"
-      ],
-      "repoCount": 1
-    },
-    {
       "login": "forbole-release-please-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32561566?v=4",
       "htmlUrl": "https://github.com/apps/forbole-release-please-bot",
-      "commits": 51,
+      "commits": 50,
       "repos": [
         {
           "repo": "forbole/kastle",
-          "commits": 51
+          "commits": 50
         }
       ],
-      "firstCommitAt": "2025-11-14T07:21:32Z",
+      "firstCommitAt": "2025-11-17T07:29:34Z",
       "firstCommitRepo": "forbole/kastle",
       "lastCommitAt": "2026-12-15T01:59:54Z",
       "activeDates": [
-        "2025-11-14",
         "2025-11-17",
         "2025-12-17",
         "2025-12-24",
@@ -1159,6 +1122,39 @@
       "repoCount": 1
     },
     {
+      "login": "thesheepcat",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/68336151?v=4",
+      "htmlUrl": "https://github.com/thesheepcat",
+      "commits": 50,
+      "repos": [
+        {
+          "repo": "thesheepcat/K-indexer",
+          "commits": 50
+        }
+      ],
+      "firstCommitAt": "2025-11-20T22:44:24Z",
+      "firstCommitRepo": "thesheepcat/K-indexer",
+      "lastCommitAt": "2026-07-06T19:44:19Z",
+      "activeDates": [
+        "2025-11-20",
+        "2025-11-22",
+        "2025-11-23",
+        "2025-11-26",
+        "2025-11-27",
+        "2025-11-29",
+        "2025-12-13",
+        "2025-12-24",
+        "2026-01-04",
+        "2026-01-05",
+        "2026-01-06",
+        "2026-02-14",
+        "2026-02-15",
+        "2026-07-05",
+        "2026-07-06"
+      ],
+      "repoCount": 1
+    },
+    {
       "login": "hmoog",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3293976?v=4",
       "htmlUrl": "https://github.com/hmoog",
@@ -1199,56 +1195,19 @@
       "repoCount": 2
     },
     {
-      "login": "marciano147",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/89093969?v=4",
-      "htmlUrl": "https://github.com/marciano147",
-      "commits": 46,
-      "repos": [
-        {
-          "repo": "KASPACOM/kaspacom-web-wallet",
-          "commits": 46
-        }
-      ],
-      "firstCommitAt": "2025-12-08T13:35:54Z",
-      "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
-      "lastCommitAt": "2026-09-10T08:30:06Z",
-      "activeDates": [
-        "2025-12-08",
-        "2025-12-12",
-        "2025-12-31",
-        "2026-01-05",
-        "2026-02-04",
-        "2026-03-07",
-        "2026-03-09",
-        "2026-03-10",
-        "2026-03-30",
-        "2026-04-20",
-        "2026-05-20",
-        "2026-06-26",
-        "2026-07-07",
-        "2026-07-21",
-        "2026-07-23",
-        "2026-07-24",
-        "2026-08-23",
-        "2026-09-01",
-        "2026-09-10"
-      ],
-      "repoCount": 1
-    },
-    {
       "login": "bzminer",
       "avatarUrl": "https://avatars.githubusercontent.com/u/83083846?v=4",
       "htmlUrl": "https://github.com/bzminer",
-      "commits": 45,
+      "commits": 46,
       "repos": [
         {
           "repo": "bzminer/bzminer",
-          "commits": 45
+          "commits": 46
         }
       ],
       "firstCommitAt": "2025-12-18T15:12:18Z",
       "firstCommitRepo": "bzminer/bzminer",
-      "lastCommitAt": "2026-12-16T21:58:48Z",
+      "lastCommitAt": "2026-12-18T22:37:41Z",
       "activeDates": [
         "2025-12-18",
         "2026-02-16",
@@ -1282,7 +1241,45 @@
         "2026-12-07",
         "2026-12-12",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "repoCount": 1
+    },
+    {
+      "login": "marciano147",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/89093969?v=4",
+      "htmlUrl": "https://github.com/marciano147",
+      "commits": 46,
+      "repos": [
+        {
+          "repo": "KASPACOM/kaspacom-web-wallet",
+          "commits": 46
+        }
+      ],
+      "firstCommitAt": "2025-12-08T13:35:54Z",
+      "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
+      "lastCommitAt": "2026-09-10T08:30:06Z",
+      "activeDates": [
+        "2025-12-08",
+        "2025-12-12",
+        "2025-12-31",
+        "2026-01-05",
+        "2026-02-04",
+        "2026-03-07",
+        "2026-03-09",
+        "2026-03-10",
+        "2026-03-30",
+        "2026-04-20",
+        "2026-05-20",
+        "2026-06-26",
+        "2026-07-07",
+        "2026-07-21",
+        "2026-07-23",
+        "2026-07-24",
+        "2026-08-23",
+        "2026-09-01",
+        "2026-09-10"
       ],
       "repoCount": 1
     },
@@ -1785,29 +1782,6 @@
       "repoCount": 2
     },
     {
-      "login": "BenBeri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4749232?v=4",
-      "htmlUrl": "https://github.com/BenBeri",
-      "commits": 8,
-      "repos": [
-        {
-          "repo": "KASPACOM/kaspacom-web-wallet",
-          "commits": 8
-        }
-      ],
-      "firstCommitAt": "2025-11-13T09:34:43Z",
-      "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
-      "lastCommitAt": "2025-12-09T11:33:40Z",
-      "activeDates": [
-        "2025-11-13",
-        "2025-11-21",
-        "2025-11-23",
-        "2025-11-25",
-        "2025-12-09"
-      ],
-      "repoCount": 1
-    },
-    {
       "login": "atharaldsen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/17765161?v=4",
       "htmlUrl": "https://github.com/atharaldsen",
@@ -1912,6 +1886,28 @@
       "repoCount": 1
     },
     {
+      "login": "BenBeri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4749232?v=4",
+      "htmlUrl": "https://github.com/BenBeri",
+      "commits": 5,
+      "repos": [
+        {
+          "repo": "KASPACOM/kaspacom-web-wallet",
+          "commits": 5
+        }
+      ],
+      "firstCommitAt": "2025-11-21T20:40:55Z",
+      "firstCommitRepo": "KASPACOM/kaspacom-web-wallet",
+      "lastCommitAt": "2025-12-09T11:33:40Z",
+      "activeDates": [
+        "2025-11-21",
+        "2025-11-23",
+        "2025-11-25",
+        "2025-12-09"
+      ],
+      "repoCount": 1
+    },
+    {
       "login": "yeren0914",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8509626?v=4",
       "htmlUrl": "https://github.com/yeren0914",
@@ -1960,27 +1956,6 @@
       "repoCount": 2
     },
     {
-      "login": "D-Stacks",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/78099568?v=4",
-      "htmlUrl": "https://github.com/D-Stacks",
-      "commits": 3,
-      "repos": [
-        {
-          "repo": "kaspanet/rusty-kaspa",
-          "commits": 3
-        }
-      ],
-      "firstCommitAt": "2026-01-08T14:54:39Z",
-      "firstCommitRepo": "kaspanet/rusty-kaspa",
-      "lastCommitAt": "2026-10-15T15:34:07Z",
-      "activeDates": [
-        "2026-01-08",
-        "2026-01-14",
-        "2026-10-15"
-      ],
-      "repoCount": 1
-    },
-    {
       "login": "Copilot",
       "avatarUrl": "https://avatars.githubusercontent.com/in/1143301?v=4",
       "htmlUrl": "https://github.com/apps/copilot-swe-agent",
@@ -2003,6 +1978,27 @@
         "2026-02-17"
       ],
       "repoCount": 2
+    },
+    {
+      "login": "D-Stacks",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78099568?v=4",
+      "htmlUrl": "https://github.com/D-Stacks",
+      "commits": 3,
+      "repos": [
+        {
+          "repo": "kaspanet/rusty-kaspa",
+          "commits": 3
+        }
+      ],
+      "firstCommitAt": "2026-01-08T14:54:39Z",
+      "firstCommitRepo": "kaspanet/rusty-kaspa",
+      "lastCommitAt": "2026-10-15T15:34:07Z",
+      "activeDates": [
+        "2026-01-08",
+        "2026-01-14",
+        "2026-10-15"
+      ],
+      "repoCount": 1
     },
     {
       "login": "rigelminer",
@@ -2206,6 +2202,25 @@
       "repoCount": 1
     },
     {
+      "login": "Drcryptodee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/90338622?v=4",
+      "htmlUrl": "https://github.com/Drcryptodee",
+      "commits": 1,
+      "repos": [
+        {
+          "repo": "kaspanet/silverscript",
+          "commits": 1
+        }
+      ],
+      "firstCommitAt": "2026-09-07T17:18:08Z",
+      "firstCommitRepo": "kaspanet/silverscript",
+      "lastCommitAt": "2026-09-07T17:18:08Z",
+      "activeDates": [
+        "2026-09-07"
+      ],
+      "repoCount": 1
+    },
+    {
       "login": "0xlegacydag",
       "avatarUrl": "https://avatars.githubusercontent.com/u/335950988?v=4",
       "htmlUrl": "https://github.com/0xlegacydag",
@@ -2278,25 +2293,6 @@
       "lastCommitAt": "2025-11-18T16:43:58Z",
       "activeDates": [
         "2025-11-18"
-      ],
-      "repoCount": 1
-    },
-    {
-      "login": "Drcryptodee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/90338622?v=4",
-      "htmlUrl": "https://github.com/Drcryptodee",
-      "commits": 1,
-      "repos": [
-        {
-          "repo": "kaspanet/silverscript",
-          "commits": 1
-        }
-      ],
-      "firstCommitAt": "2026-09-07T17:18:08Z",
-      "firstCommitRepo": "kaspanet/silverscript",
-      "lastCommitAt": "2026-09-07T17:18:08Z",
-      "activeDates": [
-        "2026-09-07"
       ],
       "repoCount": 1
     },

@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-18T09:34:02.867293+00:00",
+  "generatedAt": "2026-12-19T09:11:07.229754+00:00",
   "lookbackDays": 180,
   "releases": [
+    {
+      "repo": "kaspanet/silverscript",
+      "name": "Silverscript v1.0.3",
+      "tag": "v1.0.3",
+      "publishedAt": "2026-12-19T05:49:23Z",
+      "url": "https://github.com/kaspanet/silverscript/releases/tag/v1.0.3",
+      "prerelease": false
+    },
+    {
+      "repo": "bzminer/bzminer",
+      "name": "BzMiner v100.99",
+      "tag": "v100.99",
+      "publishedAt": "2026-12-18T22:53:12Z",
+      "url": "https://github.com/bzminer/bzminer/releases/tag/v100.99",
+      "prerelease": false
+    },
     {
       "repo": "doktor83/SRBMiner-Multi",
       "name": "SRBMiner-MULTI v3.9.8",
@@ -1184,22 +1200,6 @@
       "tag": "v2.2.0",
       "publishedAt": "2026-06-23T20:54:49Z",
       "url": "https://github.com/kaspa-ng/kaspa-rest-server/releases/tag/v2.2.0",
-      "prerelease": false
-    },
-    {
-      "repo": "supertypo/simply-kaspa-indexer",
-      "name": "v2.2.0",
-      "tag": "v2.2.0",
-      "publishedAt": "2026-06-23T18:28:40Z",
-      "url": "https://github.com/supertypo/simply-kaspa-indexer/releases/tag/v2.2.0",
-      "prerelease": false
-    },
-    {
-      "repo": "kasplex/go-krc20d",
-      "name": "for-docker-compose-kaspad-2.0.1-only",
-      "tag": "docker-compose-kaspad-2.0.1",
-      "publishedAt": "2026-06-22T09:11:24Z",
-      "url": "https://github.com/kasplex/go-krc20d/releases/tag/docker-compose-kaspad-2.0.1",
       "prerelease": false
     }
   ]

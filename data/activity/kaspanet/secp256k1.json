@@ -1,16 +1,8 @@
 {
   "repo": "kaspanet/secp256k1",
-  "generatedAt": "2026-12-18T09:34:02.867293+00:00",
+  "generatedAt": "2026-12-19T09:11:07.229754+00:00",
   "lookbackDays": 400,
   "series": [
-    {
-      "date": "2025-11-13",
-      "commits": 0,
-      "prs": 0,
-      "issues": 0,
-      "releases": 0,
-      "activeDevs": 0
-    },
     {
       "date": "2025-11-14",
       "commits": 0,
@@ -3210,6 +3202,14 @@
       "issues": 0,
       "releases": 0,
       "activeDevs": 0
+    },
+    {
+      "date": "2026-12-19",
+      "commits": 0,
+      "prs": 0,
+      "issues": 0,
+      "releases": 0,
+      "activeDevs": 0
     }
   ],
   "primaryLanguage": "C",
@@ -4139,6 +4139,13 @@
     },
     {
       "date": "2026-12-18",
+      "stars": 3,
+      "forks": 3,
+      "watchers": 0,
+      "openIssues": 1
+    },
+    {
+      "date": "2026-12-19",
       "stars": 3,
       "forks": 3,
       "watchers": 0,
